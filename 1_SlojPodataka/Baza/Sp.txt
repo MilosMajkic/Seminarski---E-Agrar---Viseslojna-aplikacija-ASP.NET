@@ -1,0 +1,321 @@
+CREATE PROCEDURE DodajParcelu
+    @Naziv NVARCHAR(100),
+    @Povrsina DECIMAL(10,2),
+    @Lokacija NVARCHAR(100),
+    @KorisnikId INT
+AS
+BEGIN
+    INSERT INTO Parcela (Naziv, Povrsina, Lokacija, KorisnikId)
+    VALUES (@Naziv, @Povrsina, @Lokacija, @KorisnikId)
+END;
+GO
+
+CREATE PROCEDURE IzmeniParcelu
+    @Id INT,
+    @Naziv NVARCHAR(100),
+    @Povrsina DECIMAL(10,2),
+    @Lokacija NVARCHAR(100)
+AS
+BEGIN
+    UPDATE Parcela
+    SET Naziv = @Naziv,
+        Povrsina = @Povrsina,
+        Lokacija = @Lokacija
+    WHERE Id = @Id
+END;
+GO
+
+CREATE PROCEDURE ObrisiParcelu
+    @Id INT
+AS
+BEGIN
+    DELETE FROM Parcela WHERE Id = @Id
+END;
+GO
+
+CREATE PROCEDURE DajSveParcele
+AS
+BEGIN
+    SELECT Id, Naziv FROM Parcela
+END;
+GO
+
+
+CREATE PROCEDURE PrijaviZaPodsticaj
+    @ParcelaId INT,
+    @PodsticajnaMeraId INT,
+    @Povrsina DECIMAL(10,2),
+    @Datum DATE
+AS
+BEGIN
+    INSERT INTO PrijavaZaPodsticaj (ParcelaId, PodsticajnaMeraId, Povrsina, Datum)
+    VALUES (@ParcelaId, @PodsticajnaMeraId, @Povrsina, @Datum)
+END;
+GO
+
+CREATE PROCEDURE IzmeniPrijavuZaPodsticaj
+    @Id INT,
+    @ParcelaId INT,
+    @PodsticajnaMeraId INT,
+    @Povrsina DECIMAL(10,2),
+    @Datum DATE
+AS
+BEGIN
+    UPDATE PrijavaZaPodsticaj
+    SET ParcelaId = @ParcelaId,
+        PodsticajnaMeraId = @PodsticajnaMeraId,
+        Povrsina = @Povrsina,
+        Datum = @Datum
+    WHERE Id = @Id
+END;
+GO
+
+CREATE PROCEDURE ObrisiPrijavuZaPodsticaj
+    @Id INT
+AS
+BEGIN
+    DELETE FROM PrijavaZaPodsticaj WHERE Id = @Id
+END;
+GO
+
+CREATE PROCEDURE DajPrijavuZaPodsticajPoId
+    @Id INT
+AS
+BEGIN
+    SELECT TOP 1 *
+    FROM PrijavaZaPodsticaj
+    WHERE Id = @Id
+END;
+GO
+
+CREATE PROCEDURE DajPregledPrijavaZaPodsticajZaKorisnika
+    @KorisnikId INT
+AS
+BEGIN
+    SELECT 
+        pp.Id AS PrijavaId,
+        pp.Datum AS DatumPrijave,
+        pp.Povrsina AS PrijavljenaPovrsina,
+        pm.Naziv AS NazivMere,
+        pm.CenaPoHektaru AS CenaPoHa,
+        p.Id AS ParcelaId,
+        p.Naziv AS NazivParcele,
+        k.Ime,
+        k.Prezime
+    FROM PrijavaZaPodsticaj pp
+    INNER JOIN PodsticajnaMera pm ON pp.PodsticajnaMeraId = pm.Id
+    INNER JOIN Parcela p ON pp.ParcelaId = p.Id
+    INNER JOIN Korisnik k ON p.KorisnikId = k.Id
+    WHERE k.Id = @KorisnikId
+END;
+GO
+
+CREATE PROCEDURE DajPrijavePoNazivuParceleZaKorisnika
+    @KorisnikId INT,
+    @NazivParcele NVARCHAR(100)
+AS
+BEGIN
+    SELECT 
+        pp.Id AS PrijavaId,
+        pp.Datum AS DatumPrijave,
+        pp.Povrsina AS PrijavljenaPovrsina,
+        pm.Naziv AS NazivMere,
+        pm.CenaPoHektaru AS CenaPoHa,
+        p.Id AS ParcelaId,
+        p.Naziv AS NazivParcele,
+        k.Ime,
+        k.Prezime
+    FROM PrijavaZaPodsticaj pp
+    INNER JOIN PodsticajnaMera pm ON pp.PodsticajnaMeraId = pm.Id
+    INNER JOIN Parcela p ON pp.ParcelaId = p.Id
+    INNER JOIN Korisnik k ON p.KorisnikId = k.Id
+    WHERE p.KorisnikId = @KorisnikId AND p.Naziv LIKE '%' + @NazivParcele + '%'
+END;
+GO
+
+CREATE PROCEDURE DodajTipAktivnosti
+    @Naziv NVARCHAR(50)
+AS
+BEGIN
+    INSERT INTO TipAktivnosti (Naziv)
+    VALUES (@Naziv)
+END;
+GO
+
+CREATE PROCEDURE DajSveTipoveAktivnosti
+AS
+BEGIN
+    SELECT * FROM TipAktivnosti
+END;
+GO
+
+CREATE PROCEDURE ObrisiTipAktivnosti
+    @Id INT
+AS
+BEGIN
+    DELETE FROM TipAktivnosti
+    WHERE Id = @Id
+END;
+GO
+
+CREATE PROCEDURE IzmeniTipAktivnosti
+    @Id INT,
+    @Naziv NVARCHAR(50)
+AS
+BEGIN
+    UPDATE TipAktivnosti
+    SET Naziv = @Naziv
+    WHERE Id = @Id
+END;
+GO
+
+CREATE PROCEDURE DodajAktivnost
+    @Opis NVARCHAR(200),
+    @Datum DATE,
+    @ParcelaId INT,
+    @TipAktivnostiId INT
+AS
+BEGIN
+    INSERT INTO Aktivnost (Opis, Datum, ParcelaId, TipAktivnostiId)
+    VALUES (@Opis, @Datum, @ParcelaId, @TipAktivnostiId)
+END;
+GO
+
+CREATE PROCEDURE IzmeniAktivnost
+    @Id INT,
+    @Opis NVARCHAR(200),
+    @Datum DATE,
+    @ParcelaId INT,
+    @TipAktivnostiId INT
+AS
+BEGIN
+    UPDATE Aktivnost
+    SET Opis = @Opis,
+        Datum = @Datum,
+        ParcelaId = @ParcelaId,
+        TipAktivnostiId = @TipAktivnostiId
+    WHERE Id = @Id
+END;
+GO
+
+CREATE PROCEDURE ObrisiAktivnost
+    @Id INT
+AS
+BEGIN
+    DELETE FROM Aktivnost WHERE Id = @Id
+END;
+GO
+
+CREATE PROCEDURE DajSveAktivnosti
+AS
+BEGIN
+    SELECT 
+        a.Id AS AktivnostId,
+        a.Opis,
+        a.Datum,
+        a.ParcelaId,
+        a.TipAktivnostiId
+    FROM Aktivnost a
+END;
+GO
+
+CREATE PROCEDURE DajAktivnostiPoOpisuZaKorisnika
+    @Opis NVARCHAR(200),
+    @KorisnikId INT
+AS
+BEGIN
+    SELECT 
+        a.Id AS AktivnostId,
+        a.Opis,
+        a.Datum,
+        ta.Naziv AS TipNaziv,
+        p.Id AS ParcelaId,
+        p.Naziv AS NazivParcele,
+        p.Povrsina,
+        k.Ime,
+        k.Prezime
+    FROM Aktivnost a
+    INNER JOIN TipAktivnosti ta ON a.TipAktivnostiId = ta.Id
+    INNER JOIN Parcela p ON a.ParcelaId = p.Id
+    INNER JOIN
+
+CREATE PROCEDURE DajSvePodsticajneMere
+AS
+BEGIN
+    SELECT * FROM PodsticajnaMera
+END;
+GO
+
+CREATE PROCEDURE DajPovrsinuParcele
+    @ParcelaId INT
+AS
+BEGIN
+    SELECT Povrsina FROM Parcela WHERE Id = @ParcelaId
+END;
+GO
+
+CREATE PROCEDURE DajPregledAktivnostiZaKorisnika
+    @KorisnikId INT
+AS
+BEGIN
+    SELECT 
+        a.Id AS AktivnostId,
+        a.Opis,
+        a.Datum,
+        ta.Naziv AS TipNaziv,
+        p.Id AS ParcelaId,
+        p.Naziv AS NazivParcele,
+        p.Povrsina,
+        k.Ime,
+        k.Prezime
+    FROM Aktivnost a
+    INNER JOIN TipAktivnosti ta ON a.TipAktivnostiId = ta.Id
+    INNER JOIN Parcela p ON a.ParcelaId = p.Id
+    INNER JOIN Korisnik k ON p.KorisnikId = k.Id
+    WHERE k.Id = @KorisnikId
+END;
+
+CREATE PROCEDURE dbo.DajParceluPoId
+    @Id INT
+AS
+BEGIN
+    SET NOCOUNT ON;
+    SELECT p.Id, p.Naziv, p.Povrsina, p.Lokacija, p.KorisnikId
+    FROM dbo.Parcela p
+    WHERE p.Id = @Id;
+END
+GO
+
+GO
+
+
+
+CREATE PROCEDURE dbo.DajSveKorisnike
+AS
+BEGIN
+    SET NOCOUNT ON;
+    SELECT Id, Ime, Prezime, Email
+    FROM dbo.Korisnik
+    ORDER BY Ime, Prezime;
+END
+GO
+
+
+
+
+GO
+CREATE PROCEDURE dbo.DajSveParcele
+AS
+BEGIN
+  SET NOCOUNT ON;
+  SELECT
+      p.Id,
+      p.Naziv,
+      CAST(p.Povrsina AS DECIMAL(10,2)) AS Povrsina,
+      ISNULL(p.Lokacija,'')              AS Lokacija,
+      ISNULL(p.KorisnikId,0)             AS KorisnikId
+  FROM dbo.Parcela p
+  ORDER BY p.Id DESC;
+END
+GO
+

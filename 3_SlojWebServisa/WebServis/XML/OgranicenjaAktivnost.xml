@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Ogranicenja>
+	<Aktivnost>
+		<OpisObavezan>true</OpisObavezan>
+		<ZabraniBuduciDatum>true</ZabraniBuduciDatum>
+		<PorukaOpis>Nije unet opis aktivnosti.</PorukaOpis>
+		<PorukaDatum>Datum aktivnosti ne može biti u budućnosti.</PorukaDatum>
+
+		<SezonskaPravila>
+			<Sezona tipId="1" od="02-01" do="05-31">Obrada zemlje uobičajeno proleće</Sezona>
+
+			<Sezona tipId="2" od="03-01" do="06-30">Setva proleće/leto</Sezona>
+
+			<Sezona tipId="3" od="02-01" do="04-30">Đubrenje rano proleće</Sezona>
+
+			<Sezona tipId="3" od="09-01" do="10-31">Đubrenje jesen</Sezona>
+
+			<Sezona tipId="4" od="07-01" do="10-31">Berba leto/jesen</Sezona>
+		</SezonskaPravila>
+
+	</Aktivnost>
+</Ogranicenja>

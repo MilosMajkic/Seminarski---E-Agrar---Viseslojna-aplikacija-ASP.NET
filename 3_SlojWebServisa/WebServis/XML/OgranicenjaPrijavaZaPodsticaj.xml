@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Ogranicenja>
+	<PrijavaZaPodsticaj>
+		<MinimalnaPovrsina>0.1</MinimalnaPovrsina>
+		<DozvoliPreklapanje>false</DozvoliPreklapanje>
+		<PorukaGreske>Prijavljena površina ne sme biti veća od površine parcele.</PorukaGreske>
+
+		<ObavezneAktivnosti fullAmountRequiresAll="true">
+			<Aktivnost tipId="1">Obrada zemlje</Aktivnost>
+			<Aktivnost tipId="2">Setva</Aktivnost>
+			<Aktivnost tipId="3">Đubrenje</Aktivnost>
+			<Aktivnost tipId="4">Berba</Aktivnost>
+		</ObavezneAktivnosti>
+
+		<DelimicnoOdobrenje dozvoljeno="true">
+			<Nacin>PoProcentu</Nacin>
+			<ProcenatPoAktivnosti>0.25</ProcenatPoAktivnosti>
+			<PorukaAkoNijePuno>Bez svih obaveznih aktivnosti ne odobrava se ceo iznos; iznos se obračunava srazmerno.</PorukaAkoNijePuno>
+		</DelimicnoOdobrenje>
+	</PrijavaZaPodsticaj>
+</Ogranicenja>

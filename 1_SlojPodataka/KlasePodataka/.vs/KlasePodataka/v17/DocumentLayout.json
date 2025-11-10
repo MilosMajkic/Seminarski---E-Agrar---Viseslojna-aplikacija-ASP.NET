@@ -1,0 +1,409 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Games\\SeminarskiMajkic\\Seminarski\\1_SlojPodataka\\KlasePodataka\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{676EBD34-2749-4C9C-9479-16F0C6EC13BE}|KlasePodataka.csproj|D:\\Games\\SeminarskiMajkic\\Seminarski\\1_SlojPodataka\\KlasePodataka\\korisnikdbklasa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{676EBD34-2749-4C9C-9479-16F0C6EC13BE}|KlasePodataka.csproj|solutionrelative:korisnikdbklasa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{676EBD34-2749-4C9C-9479-16F0C6EC13BE}|KlasePodataka.csproj|D:\\Games\\SeminarskiMajkic\\Seminarski\\1_SlojPodataka\\KlasePodataka\\parceladbklasa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{676EBD34-2749-4C9C-9479-16F0C6EC13BE}|KlasePodataka.csproj|solutionrelative:parceladbklasa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{676EBD34-2749-4C9C-9479-16F0C6EC13BE}|KlasePodataka.csproj|D:\\Games\\SeminarskiMajkic\\Seminarski\\1_SlojPodataka\\KlasePodataka\\podsticajilistaklasa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{676EBD34-2749-4C9C-9479-16F0C6EC13BE}|KlasePodataka.csproj|solutionrelative:podsticajilistaklasa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{676EBD34-2749-4C9C-9479-16F0C6EC13BE}|KlasePodataka.csproj|D:\\Games\\SeminarskiMajkic\\Seminarski\\1_SlojPodataka\\KlasePodataka\\podsticajnameradbklasa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{676EBD34-2749-4C9C-9479-16F0C6EC13BE}|KlasePodataka.csproj|solutionrelative:podsticajnameradbklasa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{676EBD34-2749-4C9C-9479-16F0C6EC13BE}|KlasePodataka.csproj|d:\\games\\seminarskimajkic\\seminarski\\1_slojpodataka\\klasepodataka\\spklase\\spprijavapodsticajdbklasa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{676EBD34-2749-4C9C-9479-16F0C6EC13BE}|KlasePodataka.csproj|solutionrelative:spklase\\spprijavapodsticajdbklasa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{676EBD34-2749-4C9C-9479-16F0C6EC13BE}|KlasePodataka.csproj|D:\\Games\\SeminarskiMajkic\\Seminarski\\1_SlojPodataka\\KlasePodataka\\spklase\\sppodsticajnameradbklasa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{676EBD34-2749-4C9C-9479-16F0C6EC13BE}|KlasePodataka.csproj|solutionrelative:spklase\\sppodsticajnameradbklasa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{676EBD34-2749-4C9C-9479-16F0C6EC13BE}|KlasePodataka.csproj|D:\\Games\\SeminarskiMajkic\\Seminarski\\1_SlojPodataka\\KlasePodataka\\spklase\\spkorisnikdbklasa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{676EBD34-2749-4C9C-9479-16F0C6EC13BE}|KlasePodataka.csproj|solutionrelative:spklase\\spkorisnikdbklasa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{676EBD34-2749-4C9C-9479-16F0C6EC13BE}|KlasePodataka.csproj|D:\\Games\\SeminarskiMajkic\\Seminarski\\1_SlojPodataka\\KlasePodataka\\prijavelistaklasa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{676EBD34-2749-4C9C-9479-16F0C6EC13BE}|KlasePodataka.csproj|solutionrelative:prijavelistaklasa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{676EBD34-2749-4C9C-9479-16F0C6EC13BE}|KlasePodataka.csproj|D:\\Games\\SeminarskiMajkic\\Seminarski\\1_SlojPodataka\\KlasePodataka\\spklase\\spaktivnostdbklasa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{676EBD34-2749-4C9C-9479-16F0C6EC13BE}|KlasePodataka.csproj|solutionrelative:spklase\\spaktivnostdbklasa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{676EBD34-2749-4C9C-9479-16F0C6EC13BE}|KlasePodataka.csproj|D:\\Games\\SeminarskiMajkic\\Seminarski\\1_SlojPodataka\\KlasePodataka\\entiteti\\aktivnostklasa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{676EBD34-2749-4C9C-9479-16F0C6EC13BE}|KlasePodataka.csproj|solutionrelative:entiteti\\aktivnostklasa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{676EBD34-2749-4C9C-9479-16F0C6EC13BE}|KlasePodataka.csproj|D:\\Games\\SeminarskiMajkic\\Seminarski\\1_SlojPodataka\\KlasePodataka\\spklase\\spparceladbklasa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{676EBD34-2749-4C9C-9479-16F0C6EC13BE}|KlasePodataka.csproj|solutionrelative:spklase\\spparceladbklasa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{676EBD34-2749-4C9C-9479-16F0C6EC13BE}|KlasePodataka.csproj|D:\\Games\\SeminarskiMajkic\\Seminarski\\1_SlojPodataka\\KlasePodataka\\entiteti\\parcelaklasa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{676EBD34-2749-4C9C-9479-16F0C6EC13BE}|KlasePodataka.csproj|solutionrelative:entiteti\\parcelaklasa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{676EBD34-2749-4C9C-9479-16F0C6EC13BE}|KlasePodataka.csproj|D:\\Games\\SeminarskiMajkic\\Seminarski\\1_SlojPodataka\\KlasePodataka\\prijavazapodsticajdbklasa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{676EBD34-2749-4C9C-9479-16F0C6EC13BE}|KlasePodataka.csproj|solutionrelative:prijavazapodsticajdbklasa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{676EBD34-2749-4C9C-9479-16F0C6EC13BE}|KlasePodataka.csproj|D:\\Games\\SeminarskiMajkic\\Seminarski\\1_SlojPodataka\\KlasePodataka\\aktivnostdbklasa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{676EBD34-2749-4C9C-9479-16F0C6EC13BE}|KlasePodataka.csproj|solutionrelative:aktivnostdbklasa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{676EBD34-2749-4C9C-9479-16F0C6EC13BE}|KlasePodataka.csproj|D:\\Games\\SeminarskiMajkic\\Seminarski\\1_SlojPodataka\\KlasePodataka\\aktivnostilistaklasa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{676EBD34-2749-4C9C-9479-16F0C6EC13BE}|KlasePodataka.csproj|solutionrelative:aktivnostilistaklasa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{676EBD34-2749-4C9C-9479-16F0C6EC13BE}|KlasePodataka.csproj|D:\\Games\\SeminarskiMajkic\\Seminarski\\1_SlojPodataka\\KlasePodataka\\entiteti\\prijavazapodsticajklasa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{676EBD34-2749-4C9C-9479-16F0C6EC13BE}|KlasePodataka.csproj|solutionrelative:entiteti\\prijavazapodsticajklasa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{676EBD34-2749-4C9C-9479-16F0C6EC13BE}|KlasePodataka.csproj|D:\\Games\\SeminarskiMajkic\\Seminarski\\1_SlojPodataka\\KlasePodataka\\spklase\\sptipaktivnostidbklasa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{676EBD34-2749-4C9C-9479-16F0C6EC13BE}|KlasePodataka.csproj|solutionrelative:spklase\\sptipaktivnostidbklasa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{676EBD34-2749-4C9C-9479-16F0C6EC13BE}|KlasePodataka.csproj|D:\\Games\\SeminarskiMajkic\\Seminarski\\1_SlojPodataka\\KlasePodataka\\tipoviaktivnostilistaklasa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{676EBD34-2749-4C9C-9479-16F0C6EC13BE}|KlasePodataka.csproj|solutionrelative:tipoviaktivnostilistaklasa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{676EBD34-2749-4C9C-9479-16F0C6EC13BE}|KlasePodataka.csproj|D:\\Games\\SeminarskiMajkic\\Seminarski\\1_SlojPodataka\\KlasePodataka\\parcelelistaklasa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{676EBD34-2749-4C9C-9479-16F0C6EC13BE}|KlasePodataka.csproj|solutionrelative:parcelelistaklasa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{676EBD34-2749-4C9C-9479-16F0C6EC13BE}|KlasePodataka.csproj|D:\\Games\\SeminarskiMajkic\\Seminarski\\1_SlojPodataka\\KlasePodataka\\tipaktivnostidbklasa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{676EBD34-2749-4C9C-9479-16F0C6EC13BE}|KlasePodataka.csproj|solutionrelative:tipaktivnostidbklasa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{676EBD34-2749-4C9C-9479-16F0C6EC13BE}|KlasePodataka.csproj|D:\\Games\\SeminarskiMajkic\\Seminarski\\1_SlojPodataka\\KlasePodataka\\entiteti\\tipaktivnostiklasa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{676EBD34-2749-4C9C-9479-16F0C6EC13BE}|KlasePodataka.csproj|solutionrelative:entiteti\\tipaktivnostiklasa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{676EBD34-2749-4C9C-9479-16F0C6EC13BE}|KlasePodataka.csproj|D:\\Games\\SeminarskiMajkic\\Seminarski\\1_SlojPodataka\\KlasePodataka\\korisnicilistaklasa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{676EBD34-2749-4C9C-9479-16F0C6EC13BE}|KlasePodataka.csproj|solutionrelative:korisnicilistaklasa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{676EBD34-2749-4C9C-9479-16F0C6EC13BE}|KlasePodataka.csproj|D:\\Games\\SeminarskiMajkic\\Seminarski\\1_SlojPodataka\\KlasePodataka\\entiteti\\podsticajnameraklasa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{676EBD34-2749-4C9C-9479-16F0C6EC13BE}|KlasePodataka.csproj|solutionrelative:entiteti\\podsticajnameraklasa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{676EBD34-2749-4C9C-9479-16F0C6EC13BE}|KlasePodataka.csproj|D:\\Games\\SeminarskiMajkic\\Seminarski\\1_SlojPodataka\\KlasePodataka\\entiteti\\korisnikklasa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{676EBD34-2749-4C9C-9479-16F0C6EC13BE}|KlasePodataka.csproj|solutionrelative:entiteti\\korisnikklasa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "KorisnikDBKlasa.cs",
+              "DocumentMoniker": "D:\\Games\\SeminarskiMajkic\\Seminarski\\1_SlojPodataka\\KlasePodataka\\KorisnikDBKlasa.cs",
+              "RelativeDocumentMoniker": "KorisnikDBKlasa.cs",
+              "ToolTip": "D:\\Games\\SeminarskiMajkic\\Seminarski\\1_SlojPodataka\\KlasePodataka\\KorisnikDBKlasa.cs",
+              "RelativeToolTip": "KorisnikDBKlasa.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-18T09:50:50.786Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "PodsticajiListaKlasa.cs",
+              "DocumentMoniker": "D:\\Games\\SeminarskiMajkic\\Seminarski\\1_SlojPodataka\\KlasePodataka\\PodsticajiListaKlasa.cs",
+              "RelativeDocumentMoniker": "PodsticajiListaKlasa.cs",
+              "ToolTip": "D:\\Games\\SeminarskiMajkic\\Seminarski\\1_SlojPodataka\\KlasePodataka\\PodsticajiListaKlasa.cs",
+              "RelativeToolTip": "PodsticajiListaKlasa.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAwwDMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-18T09:54:15.464Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ParcelaDBKlasa.cs",
+              "DocumentMoniker": "D:\\Games\\SeminarskiMajkic\\Seminarski\\1_SlojPodataka\\KlasePodataka\\ParcelaDBKlasa.cs",
+              "RelativeDocumentMoniker": "ParcelaDBKlasa.cs",
+              "ToolTip": "D:\\Games\\SeminarskiMajkic\\Seminarski\\1_SlojPodataka\\KlasePodataka\\ParcelaDBKlasa.cs",
+              "RelativeToolTip": "ParcelaDBKlasa.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAmwBgAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-18T09:49:44.61Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AktivnostKlasa.cs",
+              "DocumentMoniker": "D:\\Games\\SeminarskiMajkic\\Seminarski\\1_SlojPodataka\\KlasePodataka\\Entiteti\\AktivnostKlasa.cs",
+              "RelativeDocumentMoniker": "Entiteti\\AktivnostKlasa.cs",
+              "ToolTip": "D:\\Games\\SeminarskiMajkic\\Seminarski\\1_SlojPodataka\\KlasePodataka\\Entiteti\\AktivnostKlasa.cs",
+              "RelativeToolTip": "Entiteti\\AktivnostKlasa.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAQwCwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-18T09:42:13.231Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "SPPodsticajnaMeraDBKlasa.cs",
+              "DocumentMoniker": "D:\\Games\\SeminarskiMajkic\\Seminarski\\1_SlojPodataka\\KlasePodataka\\SPKlase\\SPPodsticajnaMeraDBKlasa.cs",
+              "RelativeDocumentMoniker": "SPKlase\\SPPodsticajnaMeraDBKlasa.cs",
+              "ToolTip": "D:\\Games\\SeminarskiMajkic\\Seminarski\\1_SlojPodataka\\KlasePodataka\\SPKlase\\SPPodsticajnaMeraDBKlasa.cs",
+              "RelativeToolTip": "SPKlase\\SPPodsticajnaMeraDBKlasa.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAACQAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-19T11:02:08.083Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "SPKorisnikDBKlasa.cs",
+              "DocumentMoniker": "D:\\Games\\SeminarskiMajkic\\Seminarski\\1_SlojPodataka\\KlasePodataka\\SPKlase\\SPKorisnikDBKlasa.cs",
+              "RelativeDocumentMoniker": "SPKlase\\SPKorisnikDBKlasa.cs",
+              "ToolTip": "D:\\Games\\SeminarskiMajkic\\Seminarski\\1_SlojPodataka\\KlasePodataka\\SPKlase\\SPKorisnikDBKlasa.cs",
+              "RelativeToolTip": "SPKlase\\SPKorisnikDBKlasa.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEsAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-18T10:54:08.047Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "SPPrijavaPodsticajDBKlasa.cs",
+              "DocumentMoniker": "D:\\Games\\SeminarskiMajkic\\Seminarski\\1_SlojPodataka\\KlasePodataka\\SPKlase\\SPPrijavaPodsticajDBKlasa.cs",
+              "RelativeDocumentMoniker": "SPKlase\\SPPrijavaPodsticajDBKlasa.cs",
+              "ToolTip": "D:\\Games\\SeminarskiMajkic\\Seminarski\\1_SlojPodataka\\KlasePodataka\\SPKlase\\SPPrijavaPodsticajDBKlasa.cs",
+              "RelativeToolTip": "SPKlase\\SPPrijavaPodsticajDBKlasa.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAgwMYAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-18T09:43:55.649Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "PodsticajnaMeraDBKlasa.cs",
+              "DocumentMoniker": "D:\\Games\\SeminarskiMajkic\\Seminarski\\1_SlojPodataka\\KlasePodataka\\PodsticajnaMeraDBKlasa.cs",
+              "RelativeDocumentMoniker": "PodsticajnaMeraDBKlasa.cs",
+              "ToolTip": "D:\\Games\\SeminarskiMajkic\\Seminarski\\1_SlojPodataka\\KlasePodataka\\PodsticajnaMeraDBKlasa.cs",
+              "RelativeToolTip": "PodsticajnaMeraDBKlasa.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-18T09:51:37.989Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "SPParcelaDBKlasa.cs",
+              "DocumentMoniker": "D:\\Games\\SeminarskiMajkic\\Seminarski\\1_SlojPodataka\\KlasePodataka\\SPKlase\\SPParcelaDBKlasa.cs",
+              "RelativeDocumentMoniker": "SPKlase\\SPParcelaDBKlasa.cs",
+              "ToolTip": "D:\\Games\\SeminarskiMajkic\\Seminarski\\1_SlojPodataka\\KlasePodataka\\SPKlase\\SPParcelaDBKlasa.cs",
+              "RelativeToolTip": "SPKlase\\SPParcelaDBKlasa.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-18T09:43:37.361Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "PrijaveListaKlasa.cs",
+              "DocumentMoniker": "D:\\Games\\SeminarskiMajkic\\Seminarski\\1_SlojPodataka\\KlasePodataka\\PrijaveListaKlasa.cs",
+              "RelativeDocumentMoniker": "PrijaveListaKlasa.cs",
+              "ToolTip": "D:\\Games\\SeminarskiMajkic\\Seminarski\\1_SlojPodataka\\KlasePodataka\\PrijaveListaKlasa.cs",
+              "RelativeToolTip": "PrijaveListaKlasa.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAA4wCcAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-18T09:52:59.239Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "SPAktivnostDBKlasa.cs",
+              "DocumentMoniker": "D:\\Games\\SeminarskiMajkic\\Seminarski\\1_SlojPodataka\\KlasePodataka\\SPKlase\\SPAktivnostDBKlasa.cs",
+              "RelativeDocumentMoniker": "SPKlase\\SPAktivnostDBKlasa.cs",
+              "ToolTip": "D:\\Games\\SeminarskiMajkic\\Seminarski\\1_SlojPodataka\\KlasePodataka\\SPKlase\\SPAktivnostDBKlasa.cs",
+              "RelativeToolTip": "SPKlase\\SPAktivnostDBKlasa.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-18T10:49:06.715Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ParcelaKlasa.cs",
+              "DocumentMoniker": "D:\\Games\\SeminarskiMajkic\\Seminarski\\1_SlojPodataka\\KlasePodataka\\Entiteti\\ParcelaKlasa.cs",
+              "RelativeDocumentMoniker": "Entiteti\\ParcelaKlasa.cs",
+              "ToolTip": "D:\\Games\\SeminarskiMajkic\\Seminarski\\1_SlojPodataka\\KlasePodataka\\Entiteti\\ParcelaKlasa.cs",
+              "RelativeToolTip": "Entiteti\\ParcelaKlasa.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-18T09:41:41.098Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "AktivnostiListaKlasa.cs",
+              "DocumentMoniker": "D:\\Games\\SeminarskiMajkic\\Seminarski\\1_SlojPodataka\\KlasePodataka\\AktivnostiListaKlasa.cs",
+              "RelativeDocumentMoniker": "AktivnostiListaKlasa.cs",
+              "ToolTip": "D:\\Games\\SeminarskiMajkic\\Seminarski\\1_SlojPodataka\\KlasePodataka\\AktivnostiListaKlasa.cs",
+              "RelativeToolTip": "AktivnostiListaKlasa.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAAAAwEwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-18T09:53:43.847Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "AktivnostDBKlasa.cs",
+              "DocumentMoniker": "D:\\Games\\SeminarskiMajkic\\Seminarski\\1_SlojPodataka\\KlasePodataka\\AktivnostDBKlasa.cs",
+              "RelativeDocumentMoniker": "AktivnostDBKlasa.cs",
+              "ToolTip": "D:\\Games\\SeminarskiMajkic\\Seminarski\\1_SlojPodataka\\KlasePodataka\\AktivnostDBKlasa.cs",
+              "RelativeToolTip": "AktivnostDBKlasa.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAAwCgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-18T09:51:24.931Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "PrijavaZaPodsticajDBKlasa.cs",
+              "DocumentMoniker": "D:\\Games\\SeminarskiMajkic\\Seminarski\\1_SlojPodataka\\KlasePodataka\\PrijavaZaPodsticajDBKlasa.cs",
+              "RelativeDocumentMoniker": "PrijavaZaPodsticajDBKlasa.cs",
+              "ToolTip": "D:\\Games\\SeminarskiMajkic\\Seminarski\\1_SlojPodataka\\KlasePodataka\\PrijavaZaPodsticajDBKlasa.cs",
+              "RelativeToolTip": "PrijavaZaPodsticajDBKlasa.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAmwDAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-18T09:50:03.69Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "PrijavaZaPodsticajKlasa.cs",
+              "DocumentMoniker": "D:\\Games\\SeminarskiMajkic\\Seminarski\\1_SlojPodataka\\KlasePodataka\\Entiteti\\PrijavaZaPodsticajKlasa.cs",
+              "RelativeDocumentMoniker": "Entiteti\\PrijavaZaPodsticajKlasa.cs",
+              "ToolTip": "D:\\Games\\SeminarskiMajkic\\Seminarski\\1_SlojPodataka\\KlasePodataka\\Entiteti\\PrijavaZaPodsticajKlasa.cs",
+              "RelativeToolTip": "Entiteti\\PrijavaZaPodsticajKlasa.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-18T09:42:37.763Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "SPTipAktivnostiDBKlasa.cs",
+              "DocumentMoniker": "D:\\Games\\SeminarskiMajkic\\Seminarski\\1_SlojPodataka\\KlasePodataka\\SPKlase\\SPTipAktivnostiDBKlasa.cs",
+              "RelativeDocumentMoniker": "SPKlase\\SPTipAktivnostiDBKlasa.cs",
+              "ToolTip": "D:\\Games\\SeminarskiMajkic\\Seminarski\\1_SlojPodataka\\KlasePodataka\\SPKlase\\SPTipAktivnostiDBKlasa.cs",
+              "RelativeToolTip": "SPKlase\\SPTipAktivnostiDBKlasa.cs",
+              "ViewState": "AgIAADwAAAAAAAAAAAAYwGcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-18T12:28:07.746Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "TipAktivnostiDBKlasa.cs",
+              "DocumentMoniker": "D:\\Games\\SeminarskiMajkic\\Seminarski\\1_SlojPodataka\\KlasePodataka\\TipAktivnostiDBKlasa.cs",
+              "RelativeDocumentMoniker": "TipAktivnostiDBKlasa.cs",
+              "ToolTip": "D:\\Games\\SeminarskiMajkic\\Seminarski\\1_SlojPodataka\\KlasePodataka\\TipAktivnostiDBKlasa.cs",
+              "RelativeToolTip": "TipAktivnostiDBKlasa.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-18T09:51:06.07Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "ParceleListaKlasa.cs",
+              "DocumentMoniker": "D:\\Games\\SeminarskiMajkic\\Seminarski\\1_SlojPodataka\\KlasePodataka\\ParceleListaKlasa.cs",
+              "RelativeDocumentMoniker": "ParceleListaKlasa.cs",
+              "ToolTip": "D:\\Games\\SeminarskiMajkic\\Seminarski\\1_SlojPodataka\\KlasePodataka\\ParceleListaKlasa.cs",
+              "RelativeToolTip": "ParceleListaKlasa.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACMAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-18T09:52:42.439Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "TipoviAktivnostiListaKlasa.cs",
+              "DocumentMoniker": "D:\\Games\\SeminarskiMajkic\\Seminarski\\1_SlojPodataka\\KlasePodataka\\TipoviAktivnostiListaKlasa.cs",
+              "RelativeDocumentMoniker": "TipoviAktivnostiListaKlasa.cs",
+              "ToolTip": "D:\\Games\\SeminarskiMajkic\\Seminarski\\1_SlojPodataka\\KlasePodataka\\TipoviAktivnostiListaKlasa.cs",
+              "RelativeToolTip": "TipoviAktivnostiListaKlasa.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-18T09:54:00.275Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "TipAktivnostiKlasa.cs",
+              "DocumentMoniker": "D:\\Games\\SeminarskiMajkic\\Seminarski\\1_SlojPodataka\\KlasePodataka\\Entiteti\\TipAktivnostiKlasa.cs",
+              "RelativeDocumentMoniker": "Entiteti\\TipAktivnostiKlasa.cs",
+              "ToolTip": "D:\\Games\\SeminarskiMajkic\\Seminarski\\1_SlojPodataka\\KlasePodataka\\Entiteti\\TipAktivnostiKlasa.cs",
+              "RelativeToolTip": "Entiteti\\TipAktivnostiKlasa.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-18T09:42:01.777Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "KorisniciListaKlasa.cs",
+              "DocumentMoniker": "D:\\Games\\SeminarskiMajkic\\Seminarski\\1_SlojPodataka\\KlasePodataka\\KorisniciListaKlasa.cs",
+              "RelativeDocumentMoniker": "KorisniciListaKlasa.cs",
+              "ToolTip": "D:\\Games\\SeminarskiMajkic\\Seminarski\\1_SlojPodataka\\KlasePodataka\\KorisniciListaKlasa.cs",
+              "RelativeToolTip": "KorisniciListaKlasa.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAiwAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-18T09:53:17.95Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "PodsticajnaMeraKlasa.cs",
+              "DocumentMoniker": "D:\\Games\\SeminarskiMajkic\\Seminarski\\1_SlojPodataka\\KlasePodataka\\Entiteti\\PodsticajnaMeraKlasa.cs",
+              "RelativeDocumentMoniker": "Entiteti\\PodsticajnaMeraKlasa.cs",
+              "ToolTip": "D:\\Games\\SeminarskiMajkic\\Seminarski\\1_SlojPodataka\\KlasePodataka\\Entiteti\\PodsticajnaMeraKlasa.cs",
+              "RelativeToolTip": "Entiteti\\PodsticajnaMeraKlasa.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-18T09:42:25.195Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "KorisnikKlasa.cs",
+              "DocumentMoniker": "D:\\Games\\SeminarskiMajkic\\Seminarski\\1_SlojPodataka\\KlasePodataka\\Entiteti\\KorisnikKlasa.cs",
+              "RelativeDocumentMoniker": "Entiteti\\KorisnikKlasa.cs",
+              "ToolTip": "D:\\Games\\SeminarskiMajkic\\Seminarski\\1_SlojPodataka\\KlasePodataka\\Entiteti\\KorisnikKlasa.cs",
+              "RelativeToolTip": "Entiteti\\KorisnikKlasa.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-18T09:41:29.437Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,136 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Games\\SeminarskiMajkic\\Seminarski\\4_SlojPrezentacije\\PrezentacionaLogika\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{692B549F-F072-41EF-8F4E-4AA7356B61F8}|PrezentacionaLogika.csproj|D:\\Games\\SeminarskiMajkic\\Seminarski\\4_SlojPrezentacije\\PrezentacionaLogika\\formaaktivnoststampaklasa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{692B549F-F072-41EF-8F4E-4AA7356B61F8}|PrezentacionaLogika.csproj|solutionrelative:formaaktivnoststampaklasa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{692B549F-F072-41EF-8F4E-4AA7356B61F8}|PrezentacionaLogika.csproj|D:\\Games\\SeminarskiMajkic\\Seminarski\\4_SlojPrezentacije\\PrezentacionaLogika\\formaprijavapodsticajunosklasa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{692B549F-F072-41EF-8F4E-4AA7356B61F8}|PrezentacionaLogika.csproj|solutionrelative:formaprijavapodsticajunosklasa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{692B549F-F072-41EF-8F4E-4AA7356B61F8}|PrezentacionaLogika.csproj|d:\\games\\seminarskimajkic\\seminarski\\4_slojprezentacije\\prezentacionalogika\\formaloginklasa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{692B549F-F072-41EF-8F4E-4AA7356B61F8}|PrezentacionaLogika.csproj|solutionrelative:formaloginklasa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{692B549F-F072-41EF-8F4E-4AA7356B61F8}|PrezentacionaLogika.csproj|D:\\Games\\SeminarskiMajkic\\Seminarski\\4_SlojPrezentacije\\PrezentacionaLogika\\formaaktivnostunosklasa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{692B549F-F072-41EF-8F4E-4AA7356B61F8}|PrezentacionaLogika.csproj|solutionrelative:formaaktivnostunosklasa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{692B549F-F072-41EF-8F4E-4AA7356B61F8}|PrezentacionaLogika.csproj|D:\\Games\\SeminarskiMajkic\\Seminarski\\4_SlojPrezentacije\\PrezentacionaLogika\\formaprijavapodsticajstampaklasa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{692B549F-F072-41EF-8F4E-4AA7356B61F8}|PrezentacionaLogika.csproj|solutionrelative:formaprijavapodsticajstampaklasa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{692B549F-F072-41EF-8F4E-4AA7356B61F8}|PrezentacionaLogika.csproj|D:\\Games\\SeminarskiMajkic\\Seminarski\\4_SlojPrezentacije\\PrezentacionaLogika\\formaprijavapodsticajeditklasa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{692B549F-F072-41EF-8F4E-4AA7356B61F8}|PrezentacionaLogika.csproj|solutionrelative:formaprijavapodsticajeditklasa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{692B549F-F072-41EF-8F4E-4AA7356B61F8}|PrezentacionaLogika.csproj|D:\\Games\\SeminarskiMajkic\\Seminarski\\4_SlojPrezentacije\\PrezentacionaLogika\\formaaktivnosteditklasa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{692B549F-F072-41EF-8F4E-4AA7356B61F8}|PrezentacionaLogika.csproj|solutionrelative:formaaktivnosteditklasa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "FormaPrijavaPodsticajStampaKlasa.cs",
+              "DocumentMoniker": "D:\\Games\\SeminarskiMajkic\\Seminarski\\4_SlojPrezentacije\\PrezentacionaLogika\\FormaPrijavaPodsticajStampaKlasa.cs",
+              "RelativeDocumentMoniker": "FormaPrijavaPodsticajStampaKlasa.cs",
+              "ToolTip": "D:\\Games\\SeminarskiMajkic\\Seminarski\\4_SlojPrezentacije\\PrezentacionaLogika\\FormaPrijavaPodsticajStampaKlasa.cs",
+              "RelativeToolTip": "FormaPrijavaPodsticajStampaKlasa.cs",
+              "ViewState": "AgIAAEwAAAAAAAAAAAAYwHQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-18T10:46:45.256Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FormaPrijavaPodsticajUnosKlasa.cs",
+              "DocumentMoniker": "D:\\Games\\SeminarskiMajkic\\Seminarski\\4_SlojPrezentacije\\PrezentacionaLogika\\FormaPrijavaPodsticajUnosKlasa.cs",
+              "RelativeDocumentMoniker": "FormaPrijavaPodsticajUnosKlasa.cs",
+              "ToolTip": "D:\\Games\\SeminarskiMajkic\\Seminarski\\4_SlojPrezentacije\\PrezentacionaLogika\\FormaPrijavaPodsticajUnosKlasa.cs",
+              "RelativeToolTip": "FormaPrijavaPodsticajUnosKlasa.cs",
+              "ViewState": "AgIAACkAAAAAAAAAAAAAwFgAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-18T10:46:21.77Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "FormaPrijavaPodsticajEditKlasa.cs",
+              "DocumentMoniker": "D:\\Games\\SeminarskiMajkic\\Seminarski\\4_SlojPrezentacije\\PrezentacionaLogika\\FormaPrijavaPodsticajEditKlasa.cs",
+              "RelativeDocumentMoniker": "FormaPrijavaPodsticajEditKlasa.cs",
+              "ToolTip": "D:\\Games\\SeminarskiMajkic\\Seminarski\\4_SlojPrezentacije\\PrezentacionaLogika\\FormaPrijavaPodsticajEditKlasa.cs",
+              "RelativeToolTip": "FormaPrijavaPodsticajEditKlasa.cs",
+              "ViewState": "AgIAACwAAAAAAAAAAAAAwFMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-18T10:46:34.131Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "FormaLoginKlasa.cs",
+              "DocumentMoniker": "D:\\Games\\SeminarskiMajkic\\Seminarski\\4_SlojPrezentacije\\PrezentacionaLogika\\FormaLoginKlasa.cs",
+              "RelativeDocumentMoniker": "FormaLoginKlasa.cs",
+              "ToolTip": "D:\\Games\\SeminarskiMajkic\\Seminarski\\4_SlojPrezentacije\\PrezentacionaLogika\\FormaLoginKlasa.cs",
+              "RelativeToolTip": "FormaLoginKlasa.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAIwDcAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-18T10:45:12.463Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "FormaAktivnostUnosKlasa.cs",
+              "DocumentMoniker": "D:\\Games\\SeminarskiMajkic\\Seminarski\\4_SlojPrezentacije\\PrezentacionaLogika\\FormaAktivnostUnosKlasa.cs",
+              "RelativeDocumentMoniker": "FormaAktivnostUnosKlasa.cs",
+              "ToolTip": "D:\\Games\\SeminarskiMajkic\\Seminarski\\4_SlojPrezentacije\\PrezentacionaLogika\\FormaAktivnostUnosKlasa.cs",
+              "RelativeToolTip": "FormaAktivnostUnosKlasa.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAB0AAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-18T10:45:27.948Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "FormaAktivnostStampaKlasa.cs",
+              "DocumentMoniker": "D:\\Games\\SeminarskiMajkic\\Seminarski\\4_SlojPrezentacije\\PrezentacionaLogika\\FormaAktivnostStampaKlasa.cs",
+              "RelativeDocumentMoniker": "FormaAktivnostStampaKlasa.cs",
+              "ToolTip": "D:\\Games\\SeminarskiMajkic\\Seminarski\\4_SlojPrezentacije\\PrezentacionaLogika\\FormaAktivnostStampaKlasa.cs",
+              "RelativeToolTip": "FormaAktivnostStampaKlasa.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAmwCwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-18T10:46:10.17Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "FormaAktivnostEditKlasa.cs",
+              "DocumentMoniker": "D:\\Games\\SeminarskiMajkic\\Seminarski\\4_SlojPrezentacije\\PrezentacionaLogika\\FormaAktivnostEditKlasa.cs",
+              "RelativeDocumentMoniker": "FormaAktivnostEditKlasa.cs",
+              "ToolTip": "D:\\Games\\SeminarskiMajkic\\Seminarski\\4_SlojPrezentacije\\PrezentacionaLogika\\FormaAktivnostEditKlasa.cs",
+              "RelativeToolTip": "FormaAktivnostEditKlasa.cs",
+              "ViewState": "AgIAADMAAAAAAAAAAAAYwFsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-18T10:45:53.905Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

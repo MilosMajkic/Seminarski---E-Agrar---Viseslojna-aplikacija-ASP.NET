@@ -1,0 +1,95 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="Site.master.cs" Inherits="KorisnickiInterfejs.SiteMaster" %>
+
+<!DOCTYPE html>
+<html lang="sr">
+<head runat="server">
+    <meta charset="utf-8" />
+    <title><%: Page.Title %> - eAgrar</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <webopt:bundlereference runat="server" path="~/Content/css" />
+    <link href="~/favicon.ico" rel="shortcut icon" type="image/x-icon" />
+
+    <!-- Hover efekat za dropdown -->
+    <style>
+        .dropdown:hover .dropdown-menu {
+            display: block;
+            margin-top: 0;
+        }
+    </style>
+</head>
+<body>
+    <form runat="server">
+     <asp:ScriptManager runat="server">
+    <Scripts>
+        <asp:ScriptReference Name="MsAjaxBundle" />
+        <asp:ScriptReference Name="jquery" />
+        <asp:ScriptReference Path="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" />
+    </Scripts>
+</asp:ScriptManager>
+
+
+        <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+            <div class="container">
+                <a class="navbar-brand" runat="server" href="~/Pocetna.aspx">eAgrar</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown"
+                        aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="navbarNavDropdown">
+                    <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                        <li class="nav-item">
+                            <a class="nav-link" runat="server" href="~/Pocetna.aspx">Početna</a>
+                        </li>
+
+                        <!-- Dropdown: Prijava za podsticaj -->
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" id="podsticajDropdown" role="button"
+                               data-bs-toggle="dropdown" aria-expanded="false">
+                                Prijava za podsticaj
+                            </a>
+                            <ul class="dropdown-menu" aria-labelledby="podsticajDropdown">
+                                    <li><a class="dropdown-item" runat="server" href="~/PrijavaPodsticajUnos.aspx">Prijava za podsticaj</a></li>
+                                <li><a class="dropdown-item" runat="server" href="~/PrijavaPodsticajPregled.aspx">Tabelarni prikaz</a></li>
+                                <li><a class="dropdown-item" runat="server" href="~/PrijavaPodsticajEdit.aspx">Izmena prijave</a></li>
+                                <li><a class="dropdown-item" runat="server" href="~/PrijavaPodsticajStampa.aspx">Štampa</a></li>
+                            </ul>
+                        </li>
+
+                        <!-- Dropdown: Aktivnosti -->
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" id="aktivnostiDropdown" role="button"
+                               data-bs-toggle="dropdown" aria-expanded="false">
+                                Aktivnosti
+                            </a>
+                            <ul class="dropdown-menu" aria-labelledby="aktivnostiDropdown">
+                                 <li><a class="dropdown-item" runat="server" href="~/UnosAktivnosti.aspx">Unos Aktivnosti</a></li>
+                                <li><a class="dropdown-item" runat="server" href="~/AktivnostiTabela.aspx">Tabelarni prikaz</a></li>
+                                <li><a class="dropdown-item" runat="server" href="~/AktivnostiIzmena.aspx">Izmena aktivnosti</a></li>
+                                <li><a class="dropdown-item" runat="server" href="~/AktivnostStampa.aspx">Štampa</a></li>
+                            </ul>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" runat="server" href="~/Odjava.aspx">Odjava</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+
+        <div class="container mt-4">
+            <asp:ContentPlaceHolder ID="MainContent" runat="server" />
+        </div>
+
+        <footer class="text-center mt-4 mb-2">
+            <p>&copy; <%: DateTime.Now.Year %> - eAgrar sistem</p>
+        </footer>
+
+        <asp:PlaceHolder runat="server">
+            <%: Scripts.Render("~/Scripts/bootstrap.js") %>
+        </asp:PlaceHolder>
+    </form>
+</body>
+</html>

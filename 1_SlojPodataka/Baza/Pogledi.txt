@@ -1,0 +1,33 @@
+CREATE VIEW PregledAktivnosti AS
+SELECT 
+    a.Id AS AktivnostId,
+    a.Opis,
+    a.Datum,
+    ta.Naziv AS TipNaziv,
+    p.Id AS ParcelaId,
+    p.Naziv AS NazivParcele,
+    p.Povrsina,
+    k.Ime,
+    k.Prezime,
+    k.Id AS KorisnikId
+FROM Aktivnost a
+INNER JOIN TipAktivnosti ta ON a.TipAktivnostiId = ta.Id
+INNER JOIN Parcela p ON a.ParcelaId = p.Id
+INNER JOIN Korisnik k ON p.KorisnikId = k.Id;
+
+CREATE VIEW PregledPrijavaZaPodsticaj AS
+SELECT 
+    pp.Id AS PrijavaId,
+    pp.Datum AS DatumPrijave,
+    pp.Povrsina AS PrijavljenaPovrsina,
+    pm.Naziv AS NazivMere,
+    pm.CenaPoHektaru AS CenaPoHa,
+    p.Id AS ParcelaId,
+    p.Naziv AS NazivParcele,
+    k.Ime,
+    k.Prezime,
+    k.Id AS KorisnikId
+FROM PrijavaZaPodsticaj pp
+INNER JOIN PodsticajnaMera pm ON pp.PodsticajnaMeraId = pm.Id
+INNER JOIN Parcela p ON pp.ParcelaId = p.Id
+INNER JOIN Korisnik k ON p.KorisnikId = k.Id;

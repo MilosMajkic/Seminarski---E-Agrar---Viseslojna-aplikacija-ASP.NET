@@ -1,0 +1,53 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Games\\SeminarskiMajkic\\Seminarski\\2_SlojPoslovneLogike\\PoslovnaLogika\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8D6869D3-40E8-4C04-B973-5395233E640E}|PoslovnaLogika.csproj|d:\\games\\seminarskimajkic\\seminarski\\2_slojposlovnelogike\\poslovnalogika\\aktivnostposlovnaklasa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8D6869D3-40E8-4C04-B973-5395233E640E}|PoslovnaLogika.csproj|solutionrelative:aktivnostposlovnaklasa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8D6869D3-40E8-4C04-B973-5395233E640E}|PoslovnaLogika.csproj|D:\\Games\\SeminarskiMajkic\\Seminarski\\2_SlojPoslovneLogike\\PoslovnaLogika\\prijavaposlovnaklasa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8D6869D3-40E8-4C04-B973-5395233E640E}|PoslovnaLogika.csproj|solutionrelative:prijavaposlovnaklasa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "PrijavaPoslovnaKlasa.cs",
+              "DocumentMoniker": "D:\\Games\\SeminarskiMajkic\\Seminarski\\2_SlojPoslovneLogike\\PoslovnaLogika\\PrijavaPoslovnaKlasa.cs",
+              "RelativeDocumentMoniker": "PrijavaPoslovnaKlasa.cs",
+              "ToolTip": "D:\\Games\\SeminarskiMajkic\\Seminarski\\2_SlojPoslovneLogike\\PoslovnaLogika\\PrijavaPoslovnaKlasa.cs",
+              "RelativeToolTip": "PrijavaPoslovnaKlasa.cs",
+              "ViewState": "AgIAADQAAAAAAAAAAAAkwFoAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-05T12:25:27.998Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AktivnostPoslovnaKlasa.cs",
+              "DocumentMoniker": "D:\\Games\\SeminarskiMajkic\\Seminarski\\2_SlojPoslovneLogike\\PoslovnaLogika\\AktivnostPoslovnaKlasa.cs",
+              "RelativeDocumentMoniker": "AktivnostPoslovnaKlasa.cs",
+              "ToolTip": "D:\\Games\\SeminarskiMajkic\\Seminarski\\2_SlojPoslovneLogike\\PoslovnaLogika\\AktivnostPoslovnaKlasa.cs*",
+              "RelativeToolTip": "AktivnostPoslovnaKlasa.cs*",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABMAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-05T12:24:50.321Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

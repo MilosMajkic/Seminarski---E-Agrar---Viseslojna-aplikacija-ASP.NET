@@ -1,0 +1,736 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Games\\SeminarskiMajkic\\Seminarski\\4_SlojPrezentacije\\KorisnickiInterfejs\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Games\\SeminarskiMajkic\\Seminarski\\2_SlojPoslovneLogike\\PoslovnaLogika\\PrijavaPoslovnaKlasa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11BC3931-689F-486E-A4B9-9F928DFCC090}|KorisnickiInterfejs.csproj|D:\\Games\\SeminarskiMajkic\\Seminarski\\4_SlojPrezentacije\\KorisnickiInterfejs\\prijavapodsticajunos.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{11BC3931-689F-486E-A4B9-9F928DFCC090}|KorisnickiInterfejs.csproj|solutionrelative:prijavapodsticajunos.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11BC3931-689F-486E-A4B9-9F928DFCC090}|KorisnickiInterfejs.csproj|D:\\Games\\SeminarskiMajkic\\Seminarski\\4_SlojPrezentacije\\KorisnickiInterfejs\\login.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{11BC3931-689F-486E-A4B9-9F928DFCC090}|KorisnickiInterfejs.csproj|solutionrelative:login.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11BC3931-689F-486E-A4B9-9F928DFCC090}|KorisnickiInterfejs.csproj|D:\\Games\\SeminarskiMajkic\\Seminarski\\4_SlojPrezentacije\\KorisnickiInterfejs\\login.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{11BC3931-689F-486E-A4B9-9F928DFCC090}|KorisnickiInterfejs.csproj|solutionrelative:login.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11BC3931-689F-486E-A4B9-9F928DFCC090}|KorisnickiInterfejs.csproj|D:\\Games\\SeminarskiMajkic\\Seminarski\\4_SlojPrezentacije\\KorisnickiInterfejs\\unosaktivnosti.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{11BC3931-689F-486E-A4B9-9F928DFCC090}|KorisnickiInterfejs.csproj|solutionrelative:unosaktivnosti.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11BC3931-689F-486E-A4B9-9F928DFCC090}|KorisnickiInterfejs.csproj|D:\\Games\\SeminarskiMajkic\\Seminarski\\4_SlojPrezentacije\\KorisnickiInterfejs\\prijavapodsticajdetaljiizmena.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{11BC3931-689F-486E-A4B9-9F928DFCC090}|KorisnickiInterfejs.csproj|solutionrelative:prijavapodsticajdetaljiizmena.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11BC3931-689F-486E-A4B9-9F928DFCC090}|KorisnickiInterfejs.csproj|D:\\Games\\SeminarskiMajkic\\Seminarski\\4_SlojPrezentacije\\KorisnickiInterfejs\\prijavapodsticajdetaljiizmena.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{11BC3931-689F-486E-A4B9-9F928DFCC090}|KorisnickiInterfejs.csproj|solutionrelative:prijavapodsticajdetaljiizmena.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11BC3931-689F-486E-A4B9-9F928DFCC090}|KorisnickiInterfejs.csproj|D:\\Games\\SeminarskiMajkic\\Seminarski\\4_SlojPrezentacije\\KorisnickiInterfejs\\prijavapodsticajedit.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{11BC3931-689F-486E-A4B9-9F928DFCC090}|KorisnickiInterfejs.csproj|solutionrelative:prijavapodsticajedit.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11BC3931-689F-486E-A4B9-9F928DFCC090}|KorisnickiInterfejs.csproj|D:\\Games\\SeminarskiMajkic\\Seminarski\\4_SlojPrezentacije\\KorisnickiInterfejs\\prijavapodsticajedit.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{11BC3931-689F-486E-A4B9-9F928DFCC090}|KorisnickiInterfejs.csproj|solutionrelative:prijavapodsticajedit.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11BC3931-689F-486E-A4B9-9F928DFCC090}|KorisnickiInterfejs.csproj|D:\\Games\\SeminarskiMajkic\\Seminarski\\4_SlojPrezentacije\\KorisnickiInterfejs\\prijavapodsticajpregled.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{11BC3931-689F-486E-A4B9-9F928DFCC090}|KorisnickiInterfejs.csproj|solutionrelative:prijavapodsticajpregled.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11BC3931-689F-486E-A4B9-9F928DFCC090}|KorisnickiInterfejs.csproj|D:\\Games\\SeminarskiMajkic\\Seminarski\\4_SlojPrezentacije\\KorisnickiInterfejs\\prijavapodsticajpregled.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{11BC3931-689F-486E-A4B9-9F928DFCC090}|KorisnickiInterfejs.csproj|solutionrelative:prijavapodsticajpregled.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11BC3931-689F-486E-A4B9-9F928DFCC090}|KorisnickiInterfejs.csproj|D:\\Games\\SeminarskiMajkic\\Seminarski\\4_SlojPrezentacije\\KorisnickiInterfejs\\prijavapodsticajstampa.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{11BC3931-689F-486E-A4B9-9F928DFCC090}|KorisnickiInterfejs.csproj|solutionrelative:prijavapodsticajstampa.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11BC3931-689F-486E-A4B9-9F928DFCC090}|KorisnickiInterfejs.csproj|D:\\Games\\SeminarskiMajkic\\Seminarski\\4_SlojPrezentacije\\KorisnickiInterfejs\\prijavapodsticajstampa.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{11BC3931-689F-486E-A4B9-9F928DFCC090}|KorisnickiInterfejs.csproj|solutionrelative:prijavapodsticajstampa.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11BC3931-689F-486E-A4B9-9F928DFCC090}|KorisnickiInterfejs.csproj|D:\\Games\\SeminarskiMajkic\\Seminarski\\4_SlojPrezentacije\\KorisnickiInterfejs\\prijavapodsticajunos.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{11BC3931-689F-486E-A4B9-9F928DFCC090}|KorisnickiInterfejs.csproj|solutionrelative:prijavapodsticajunos.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11BC3931-689F-486E-A4B9-9F928DFCC090}|KorisnickiInterfejs.csproj|D:\\Games\\SeminarskiMajkic\\Seminarski\\4_SlojPrezentacije\\KorisnickiInterfejs\\aktivnostdetaljiizmena.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{11BC3931-689F-486E-A4B9-9F928DFCC090}|KorisnickiInterfejs.csproj|solutionrelative:aktivnostdetaljiizmena.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11BC3931-689F-486E-A4B9-9F928DFCC090}|KorisnickiInterfejs.csproj|D:\\Games\\SeminarskiMajkic\\Seminarski\\4_SlojPrezentacije\\KorisnickiInterfejs\\aktivnostdetaljiizmena.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{11BC3931-689F-486E-A4B9-9F928DFCC090}|KorisnickiInterfejs.csproj|solutionrelative:aktivnostdetaljiizmena.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11BC3931-689F-486E-A4B9-9F928DFCC090}|KorisnickiInterfejs.csproj|D:\\Games\\SeminarskiMajkic\\Seminarski\\4_SlojPrezentacije\\KorisnickiInterfejs\\aktivnostiizmena.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{11BC3931-689F-486E-A4B9-9F928DFCC090}|KorisnickiInterfejs.csproj|solutionrelative:aktivnostiizmena.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11BC3931-689F-486E-A4B9-9F928DFCC090}|KorisnickiInterfejs.csproj|D:\\Games\\SeminarskiMajkic\\Seminarski\\4_SlojPrezentacije\\KorisnickiInterfejs\\aktivnostiizmena.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{11BC3931-689F-486E-A4B9-9F928DFCC090}|KorisnickiInterfejs.csproj|solutionrelative:aktivnostiizmena.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11BC3931-689F-486E-A4B9-9F928DFCC090}|KorisnickiInterfejs.csproj|D:\\Games\\SeminarskiMajkic\\Seminarski\\4_SlojPrezentacije\\KorisnickiInterfejs\\aktivnostitabela.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{11BC3931-689F-486E-A4B9-9F928DFCC090}|KorisnickiInterfejs.csproj|solutionrelative:aktivnostitabela.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11BC3931-689F-486E-A4B9-9F928DFCC090}|KorisnickiInterfejs.csproj|D:\\Games\\SeminarskiMajkic\\Seminarski\\4_SlojPrezentacije\\KorisnickiInterfejs\\aktivnostitabela.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{11BC3931-689F-486E-A4B9-9F928DFCC090}|KorisnickiInterfejs.csproj|solutionrelative:aktivnostitabela.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11BC3931-689F-486E-A4B9-9F928DFCC090}|KorisnickiInterfejs.csproj|D:\\Games\\SeminarskiMajkic\\Seminarski\\4_SlojPrezentacije\\KorisnickiInterfejs\\aktivnoststampa.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{11BC3931-689F-486E-A4B9-9F928DFCC090}|KorisnickiInterfejs.csproj|solutionrelative:aktivnoststampa.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11BC3931-689F-486E-A4B9-9F928DFCC090}|KorisnickiInterfejs.csproj|D:\\Games\\SeminarskiMajkic\\Seminarski\\4_SlojPrezentacije\\KorisnickiInterfejs\\aktivnoststampa.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{11BC3931-689F-486E-A4B9-9F928DFCC090}|KorisnickiInterfejs.csproj|solutionrelative:aktivnoststampa.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11BC3931-689F-486E-A4B9-9F928DFCC090}|KorisnickiInterfejs.csproj|D:\\Games\\SeminarskiMajkic\\Seminarski\\4_SlojPrezentacije\\KorisnickiInterfejs\\unosaktivnosti.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{11BC3931-689F-486E-A4B9-9F928DFCC090}|KorisnickiInterfejs.csproj|solutionrelative:unosaktivnosti.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11BC3931-689F-486E-A4B9-9F928DFCC090}|KorisnickiInterfejs.csproj|D:\\Games\\SeminarskiMajkic\\Seminarski\\4_SlojPrezentacije\\KorisnickiInterfejs\\pocetna.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{11BC3931-689F-486E-A4B9-9F928DFCC090}|KorisnickiInterfejs.csproj|solutionrelative:pocetna.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11BC3931-689F-486E-A4B9-9F928DFCC090}|KorisnickiInterfejs.csproj|D:\\Games\\SeminarskiMajkic\\Seminarski\\4_SlojPrezentacije\\KorisnickiInterfejs\\pocetna.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{11BC3931-689F-486E-A4B9-9F928DFCC090}|KorisnickiInterfejs.csproj|solutionrelative:pocetna.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11BC3931-689F-486E-A4B9-9F928DFCC090}|KorisnickiInterfejs.csproj|D:\\Games\\SeminarskiMajkic\\Seminarski\\4_SlojPrezentacije\\KorisnickiInterfejs\\admin.master||{B30AFBFF-D992-43B7-B62D-2642580A2883}",
+      "RelativeMoniker": "D:0:0:{11BC3931-689F-486E-A4B9-9F928DFCC090}|KorisnickiInterfejs.csproj|solutionrelative:admin.master||{B30AFBFF-D992-43B7-B62D-2642580A2883}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11BC3931-689F-486E-A4B9-9F928DFCC090}|KorisnickiInterfejs.csproj|D:\\Games\\SeminarskiMajkic\\Seminarski\\4_SlojPrezentacije\\KorisnickiInterfejs\\login.master||{B30AFBFF-D992-43B7-B62D-2642580A2883}",
+      "RelativeMoniker": "D:0:0:{11BC3931-689F-486E-A4B9-9F928DFCC090}|KorisnickiInterfejs.csproj|solutionrelative:login.master||{B30AFBFF-D992-43B7-B62D-2642580A2883}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11BC3931-689F-486E-A4B9-9F928DFCC090}|KorisnickiInterfejs.csproj|D:\\Games\\SeminarskiMajkic\\Seminarski\\4_SlojPrezentacije\\KorisnickiInterfejs\\site.master||{B30AFBFF-D992-43B7-B62D-2642580A2883}",
+      "RelativeMoniker": "D:0:0:{11BC3931-689F-486E-A4B9-9F928DFCC090}|KorisnickiInterfejs.csproj|solutionrelative:site.master||{B30AFBFF-D992-43B7-B62D-2642580A2883}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11BC3931-689F-486E-A4B9-9F928DFCC090}|KorisnickiInterfejs.csproj|D:\\Games\\SeminarskiMajkic\\Seminarski\\4_SlojPrezentacije\\KorisnickiInterfejs\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{11BC3931-689F-486E-A4B9-9F928DFCC090}|KorisnickiInterfejs.csproj|solutionrelative:web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11BC3931-689F-486E-A4B9-9F928DFCC090}|KorisnickiInterfejs.csproj|D:\\Games\\SeminarskiMajkic\\Seminarski\\4_SlojPrezentacije\\KorisnickiInterfejs\\admin.master.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{11BC3931-689F-486E-A4B9-9F928DFCC090}|KorisnickiInterfejs.csproj|solutionrelative:admin.master.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11BC3931-689F-486E-A4B9-9F928DFCC090}|KorisnickiInterfejs.csproj|D:\\Games\\SeminarskiMajkic\\Seminarski\\4_SlojPrezentacije\\KorisnickiInterfejs\\admin.master.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{11BC3931-689F-486E-A4B9-9F928DFCC090}|KorisnickiInterfejs.csproj|solutionrelative:admin.master.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11BC3931-689F-486E-A4B9-9F928DFCC090}|KorisnickiInterfejs.csproj|D:\\Games\\SeminarskiMajkic\\Seminarski\\4_SlojPrezentacije\\KorisnickiInterfejs\\adminpocetna.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{11BC3931-689F-486E-A4B9-9F928DFCC090}|KorisnickiInterfejs.csproj|solutionrelative:adminpocetna.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11BC3931-689F-486E-A4B9-9F928DFCC090}|KorisnickiInterfejs.csproj|D:\\Games\\SeminarskiMajkic\\Seminarski\\4_SlojPrezentacije\\KorisnickiInterfejs\\adminpocetna.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{11BC3931-689F-486E-A4B9-9F928DFCC090}|KorisnickiInterfejs.csproj|solutionrelative:adminpocetna.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11BC3931-689F-486E-A4B9-9F928DFCC090}|KorisnickiInterfejs.csproj|D:\\Games\\SeminarskiMajkic\\Seminarski\\4_SlojPrezentacije\\KorisnickiInterfejs\\login.aspx.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{11BC3931-689F-486E-A4B9-9F928DFCC090}|KorisnickiInterfejs.csproj|solutionrelative:login.aspx.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11BC3931-689F-486E-A4B9-9F928DFCC090}|KorisnickiInterfejs.csproj|D:\\Games\\SeminarskiMajkic\\Seminarski\\4_SlojPrezentacije\\KorisnickiInterfejs\\prijavapodsticajdetaljiizmena.aspx.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{11BC3931-689F-486E-A4B9-9F928DFCC090}|KorisnickiInterfejs.csproj|solutionrelative:prijavapodsticajdetaljiizmena.aspx.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11BC3931-689F-486E-A4B9-9F928DFCC090}|KorisnickiInterfejs.csproj|D:\\Games\\SeminarskiMajkic\\Seminarski\\4_SlojPrezentacije\\KorisnickiInterfejs\\aktivnostdetaljiizmena.aspx.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{11BC3931-689F-486E-A4B9-9F928DFCC090}|KorisnickiInterfejs.csproj|solutionrelative:aktivnostdetaljiizmena.aspx.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Seminarski\\1_SlojPodataka\\KlasePodataka\\SPKlase\\SPPrijavaPodsticajDBKlasa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Seminarski\\1_SlojPodataka\\KlasePodataka\\SPKlase\\SPParcelaDBKlasa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Seminarski\\1_SlojPodataka\\KlasePodataka\\SPKlase\\SPAktivnostDBKlasa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Seminarski\\4_SlojPrezentacije\\PrezentacionaLogika\\FormaAktivnostUnosKlasa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11BC3931-689F-486E-A4B9-9F928DFCC090}|KorisnickiInterfejs.csproj|D:\\Games\\SeminarskiMajkic\\Seminarski\\4_SlojPrezentacije\\KorisnickiInterfejs\\odjava.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{11BC3931-689F-486E-A4B9-9F928DFCC090}|KorisnickiInterfejs.csproj|solutionrelative:odjava.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11BC3931-689F-486E-A4B9-9F928DFCC090}|KorisnickiInterfejs.csproj|D:\\Games\\SeminarskiMajkic\\Seminarski\\4_SlojPrezentacije\\KorisnickiInterfejs\\odjava.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{11BC3931-689F-486E-A4B9-9F928DFCC090}|KorisnickiInterfejs.csproj|solutionrelative:odjava.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11BC3931-689F-486E-A4B9-9F928DFCC090}|KorisnickiInterfejs.csproj|D:\\Games\\SeminarskiMajkic\\Seminarski\\4_SlojPrezentacije\\KorisnickiInterfejs\\login.master.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{11BC3931-689F-486E-A4B9-9F928DFCC090}|KorisnickiInterfejs.csproj|solutionrelative:login.master.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11BC3931-689F-486E-A4B9-9F928DFCC090}|KorisnickiInterfejs.csproj|D:\\Games\\SeminarskiMajkic\\Seminarski\\4_SlojPrezentacije\\KorisnickiInterfejs\\pocetna.aspx.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{11BC3931-689F-486E-A4B9-9F928DFCC090}|KorisnickiInterfejs.csproj|solutionrelative:pocetna.aspx.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11BC3931-689F-486E-A4B9-9F928DFCC090}|KorisnickiInterfejs.csproj|D:\\Games\\SeminarskiMajkic\\Seminarski\\4_SlojPrezentacije\\KorisnickiInterfejs\\login.master.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{11BC3931-689F-486E-A4B9-9F928DFCC090}|KorisnickiInterfejs.csproj|solutionrelative:login.master.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PrijavaPoslovnaKlasa.cs",
+              "DocumentMoniker": "D:\\Games\\SeminarskiMajkic\\Seminarski\\2_SlojPoslovneLogike\\PoslovnaLogika\\PrijavaPoslovnaKlasa.cs",
+              "RelativeDocumentMoniker": "..\\..\\2_SlojPoslovneLogike\\PoslovnaLogika\\PrijavaPoslovnaKlasa.cs",
+              "ToolTip": "D:\\Games\\SeminarskiMajkic\\Seminarski\\2_SlojPoslovneLogike\\PoslovnaLogika\\PrijavaPoslovnaKlasa.cs",
+              "RelativeToolTip": "..\\..\\2_SlojPoslovneLogike\\PoslovnaLogika\\PrijavaPoslovnaKlasa.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-05T19:03:51.755Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "PrijavaPodsticajEdit.aspx",
+              "DocumentMoniker": "D:\\Games\\SeminarskiMajkic\\Seminarski\\4_SlojPrezentacije\\KorisnickiInterfejs\\PrijavaPodsticajEdit.aspx",
+              "RelativeDocumentMoniker": "PrijavaPodsticajEdit.aspx",
+              "ToolTip": "D:\\Games\\SeminarskiMajkic\\Seminarski\\4_SlojPrezentacije\\KorisnickiInterfejs\\PrijavaPodsticajEdit.aspx",
+              "RelativeToolTip": "PrijavaPodsticajEdit.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-07-19T14:36:09.64Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "PrijavaPodsticajPregled.aspx.cs",
+              "DocumentMoniker": "D:\\Games\\SeminarskiMajkic\\Seminarski\\4_SlojPrezentacije\\KorisnickiInterfejs\\PrijavaPodsticajPregled.aspx.cs",
+              "RelativeDocumentMoniker": "PrijavaPodsticajPregled.aspx.cs",
+              "ToolTip": "D:\\Games\\SeminarskiMajkic\\Seminarski\\4_SlojPrezentacije\\KorisnickiInterfejs\\PrijavaPodsticajPregled.aspx.cs",
+              "RelativeToolTip": "PrijavaPodsticajPregled.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-19T14:21:09.276Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "PrijavaPodsticajPregled.aspx",
+              "DocumentMoniker": "D:\\Games\\SeminarskiMajkic\\Seminarski\\4_SlojPrezentacije\\KorisnickiInterfejs\\PrijavaPodsticajPregled.aspx",
+              "RelativeDocumentMoniker": "PrijavaPodsticajPregled.aspx",
+              "ToolTip": "D:\\Games\\SeminarskiMajkic\\Seminarski\\4_SlojPrezentacije\\KorisnickiInterfejs\\PrijavaPodsticajPregled.aspx",
+              "RelativeToolTip": "PrijavaPodsticajPregled.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-07-19T14:20:37.581Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "PrijavaPodsticajStampa.aspx.cs",
+              "DocumentMoniker": "D:\\Games\\SeminarskiMajkic\\Seminarski\\4_SlojPrezentacije\\KorisnickiInterfejs\\PrijavaPodsticajStampa.aspx.cs",
+              "RelativeDocumentMoniker": "PrijavaPodsticajStampa.aspx.cs",
+              "ToolTip": "D:\\Games\\SeminarskiMajkic\\Seminarski\\4_SlojPrezentacije\\KorisnickiInterfejs\\PrijavaPodsticajStampa.aspx.cs",
+              "RelativeToolTip": "PrijavaPodsticajStampa.aspx.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAYwCUAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-19T14:13:03.553Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "UnosAktivnosti.aspx.cs",
+              "DocumentMoniker": "D:\\Games\\SeminarskiMajkic\\Seminarski\\4_SlojPrezentacije\\KorisnickiInterfejs\\UnosAktivnosti.aspx.cs",
+              "RelativeDocumentMoniker": "UnosAktivnosti.aspx.cs",
+              "ToolTip": "D:\\Games\\SeminarskiMajkic\\Seminarski\\4_SlojPrezentacije\\KorisnickiInterfejs\\UnosAktivnosti.aspx.cs",
+              "RelativeToolTip": "UnosAktivnosti.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADIAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-18T12:17:43.76Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Login.aspx",
+              "DocumentMoniker": "D:\\Games\\SeminarskiMajkic\\Seminarski\\4_SlojPrezentacije\\KorisnickiInterfejs\\Login.aspx",
+              "RelativeDocumentMoniker": "Login.aspx",
+              "ToolTip": "D:\\Games\\SeminarskiMajkic\\Seminarski\\4_SlojPrezentacije\\KorisnickiInterfejs\\Login.aspx",
+              "RelativeToolTip": "Login.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-07-18T11:30:47.798Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Login.aspx.cs",
+              "DocumentMoniker": "D:\\Games\\SeminarskiMajkic\\Seminarski\\4_SlojPrezentacije\\KorisnickiInterfejs\\Login.aspx.cs",
+              "RelativeDocumentMoniker": "Login.aspx.cs",
+              "ToolTip": "D:\\Games\\SeminarskiMajkic\\Seminarski\\4_SlojPrezentacije\\KorisnickiInterfejs\\Login.aspx.cs",
+              "RelativeToolTip": "Login.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACYAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-18T11:30:55.283Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "PrijavaPodsticajUnos.aspx.cs",
+              "DocumentMoniker": "D:\\Games\\SeminarskiMajkic\\Seminarski\\4_SlojPrezentacije\\KorisnickiInterfejs\\PrijavaPodsticajUnos.aspx.cs",
+              "RelativeDocumentMoniker": "PrijavaPodsticajUnos.aspx.cs",
+              "ToolTip": "D:\\Games\\SeminarskiMajkic\\Seminarski\\4_SlojPrezentacije\\KorisnickiInterfejs\\PrijavaPodsticajUnos.aspx.cs",
+              "RelativeToolTip": "PrijavaPodsticajUnos.aspx.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAgwCQAAABSAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-19T11:05:38.58Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "PrijavaPodsticajEdit.aspx.cs",
+              "DocumentMoniker": "D:\\Games\\SeminarskiMajkic\\Seminarski\\4_SlojPrezentacije\\KorisnickiInterfejs\\PrijavaPodsticajEdit.aspx.cs",
+              "RelativeDocumentMoniker": "PrijavaPodsticajEdit.aspx.cs",
+              "ToolTip": "D:\\Games\\SeminarskiMajkic\\Seminarski\\4_SlojPrezentacije\\KorisnickiInterfejs\\PrijavaPodsticajEdit.aspx.cs",
+              "RelativeToolTip": "PrijavaPodsticajEdit.aspx.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAswEMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-19T14:36:22.391Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "PrijavaPodsticajDetaljiIzmena.aspx.cs",
+              "DocumentMoniker": "D:\\Games\\SeminarskiMajkic\\Seminarski\\4_SlojPrezentacije\\KorisnickiInterfejs\\PrijavaPodsticajDetaljiIzmena.aspx.cs",
+              "RelativeDocumentMoniker": "PrijavaPodsticajDetaljiIzmena.aspx.cs",
+              "ToolTip": "D:\\Games\\SeminarskiMajkic\\Seminarski\\4_SlojPrezentacije\\KorisnickiInterfejs\\PrijavaPodsticajDetaljiIzmena.aspx.cs",
+              "RelativeToolTip": "PrijavaPodsticajDetaljiIzmena.aspx.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAkwEcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-19T14:38:47.31Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "PrijavaPodsticajDetaljiIzmena.aspx",
+              "DocumentMoniker": "D:\\Games\\SeminarskiMajkic\\Seminarski\\4_SlojPrezentacije\\KorisnickiInterfejs\\PrijavaPodsticajDetaljiIzmena.aspx",
+              "RelativeDocumentMoniker": "PrijavaPodsticajDetaljiIzmena.aspx",
+              "ToolTip": "D:\\Games\\SeminarskiMajkic\\Seminarski\\4_SlojPrezentacije\\KorisnickiInterfejs\\PrijavaPodsticajDetaljiIzmena.aspx",
+              "RelativeToolTip": "PrijavaPodsticajDetaljiIzmena.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-07-19T14:38:32.778Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "PrijavaPodsticajStampa.aspx",
+              "DocumentMoniker": "D:\\Games\\SeminarskiMajkic\\Seminarski\\4_SlojPrezentacije\\KorisnickiInterfejs\\PrijavaPodsticajStampa.aspx",
+              "RelativeDocumentMoniker": "PrijavaPodsticajStampa.aspx",
+              "ToolTip": "D:\\Games\\SeminarskiMajkic\\Seminarski\\4_SlojPrezentacije\\KorisnickiInterfejs\\PrijavaPodsticajStampa.aspx",
+              "RelativeToolTip": "PrijavaPodsticajStampa.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-07-19T14:12:10.618Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "PrijavaPodsticajUnos.aspx",
+              "DocumentMoniker": "D:\\Games\\SeminarskiMajkic\\Seminarski\\4_SlojPrezentacije\\KorisnickiInterfejs\\PrijavaPodsticajUnos.aspx",
+              "RelativeDocumentMoniker": "PrijavaPodsticajUnos.aspx",
+              "ToolTip": "D:\\Games\\SeminarskiMajkic\\Seminarski\\4_SlojPrezentacije\\KorisnickiInterfejs\\PrijavaPodsticajUnos.aspx",
+              "RelativeToolTip": "PrijavaPodsticajUnos.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-07-19T11:05:23.215Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "AktivnostDetaljiIzmena.aspx.cs",
+              "DocumentMoniker": "D:\\Games\\SeminarskiMajkic\\Seminarski\\4_SlojPrezentacije\\KorisnickiInterfejs\\AktivnostDetaljiIzmena.aspx.cs",
+              "RelativeDocumentMoniker": "AktivnostDetaljiIzmena.aspx.cs",
+              "ToolTip": "D:\\Games\\SeminarskiMajkic\\Seminarski\\4_SlojPrezentacije\\KorisnickiInterfejs\\AktivnostDetaljiIzmena.aspx.cs",
+              "RelativeToolTip": "AktivnostDetaljiIzmena.aspx.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAswEUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-19T10:09:09.541Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "AktivnostDetaljiIzmena.aspx",
+              "DocumentMoniker": "D:\\Games\\SeminarskiMajkic\\Seminarski\\4_SlojPrezentacije\\KorisnickiInterfejs\\AktivnostDetaljiIzmena.aspx",
+              "RelativeDocumentMoniker": "AktivnostDetaljiIzmena.aspx",
+              "ToolTip": "D:\\Games\\SeminarskiMajkic\\Seminarski\\4_SlojPrezentacije\\KorisnickiInterfejs\\AktivnostDetaljiIzmena.aspx",
+              "RelativeToolTip": "AktivnostDetaljiIzmena.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-07-19T10:08:57.936Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "AktivnostiIzmena.aspx.cs",
+              "DocumentMoniker": "D:\\Games\\SeminarskiMajkic\\Seminarski\\4_SlojPrezentacije\\KorisnickiInterfejs\\AktivnostiIzmena.aspx.cs",
+              "RelativeDocumentMoniker": "AktivnostiIzmena.aspx.cs",
+              "ToolTip": "D:\\Games\\SeminarskiMajkic\\Seminarski\\4_SlojPrezentacije\\KorisnickiInterfejs\\AktivnostiIzmena.aspx.cs",
+              "RelativeToolTip": "AktivnostiIzmena.aspx.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAA3wDAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-19T10:03:36.225Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "AktivnostiIzmena.aspx",
+              "DocumentMoniker": "D:\\Games\\SeminarskiMajkic\\Seminarski\\4_SlojPrezentacije\\KorisnickiInterfejs\\AktivnostiIzmena.aspx",
+              "RelativeDocumentMoniker": "AktivnostiIzmena.aspx",
+              "ToolTip": "D:\\Games\\SeminarskiMajkic\\Seminarski\\4_SlojPrezentacije\\KorisnickiInterfejs\\AktivnostiIzmena.aspx",
+              "RelativeToolTip": "AktivnostiIzmena.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-07-19T10:03:21.827Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "AktivnostiTabela.aspx.cs",
+              "DocumentMoniker": "D:\\Games\\SeminarskiMajkic\\Seminarski\\4_SlojPrezentacije\\KorisnickiInterfejs\\AktivnostiTabela.aspx.cs",
+              "RelativeDocumentMoniker": "AktivnostiTabela.aspx.cs",
+              "ToolTip": "D:\\Games\\SeminarskiMajkic\\Seminarski\\4_SlojPrezentacije\\KorisnickiInterfejs\\AktivnostiTabela.aspx.cs",
+              "RelativeToolTip": "AktivnostiTabela.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-19T09:13:56.5Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "AktivnostiTabela.aspx",
+              "DocumentMoniker": "D:\\Games\\SeminarskiMajkic\\Seminarski\\4_SlojPrezentacije\\KorisnickiInterfejs\\AktivnostiTabela.aspx",
+              "RelativeDocumentMoniker": "AktivnostiTabela.aspx",
+              "ToolTip": "D:\\Games\\SeminarskiMajkic\\Seminarski\\4_SlojPrezentacije\\KorisnickiInterfejs\\AktivnostiTabela.aspx",
+              "RelativeToolTip": "AktivnostiTabela.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-07-19T09:13:36.141Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "AktivnostStampa.aspx",
+              "DocumentMoniker": "D:\\Games\\SeminarskiMajkic\\Seminarski\\4_SlojPrezentacije\\KorisnickiInterfejs\\AktivnostStampa.aspx",
+              "RelativeDocumentMoniker": "AktivnostStampa.aspx",
+              "ToolTip": "D:\\Games\\SeminarskiMajkic\\Seminarski\\4_SlojPrezentacije\\KorisnickiInterfejs\\AktivnostStampa.aspx",
+              "RelativeToolTip": "AktivnostStampa.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-07-19T10:27:03.553Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "AktivnostStampa.aspx.cs",
+              "DocumentMoniker": "D:\\Games\\SeminarskiMajkic\\Seminarski\\4_SlojPrezentacije\\KorisnickiInterfejs\\AktivnostStampa.aspx.cs",
+              "RelativeDocumentMoniker": "AktivnostStampa.aspx.cs",
+              "ToolTip": "D:\\Games\\SeminarskiMajkic\\Seminarski\\4_SlojPrezentacije\\KorisnickiInterfejs\\AktivnostStampa.aspx.cs",
+              "RelativeToolTip": "AktivnostStampa.aspx.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAAwCkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-19T10:28:03.251Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "UnosAktivnosti.aspx",
+              "DocumentMoniker": "D:\\Games\\SeminarskiMajkic\\Seminarski\\4_SlojPrezentacije\\KorisnickiInterfejs\\UnosAktivnosti.aspx",
+              "RelativeDocumentMoniker": "UnosAktivnosti.aspx",
+              "ToolTip": "D:\\Games\\SeminarskiMajkic\\Seminarski\\4_SlojPrezentacije\\KorisnickiInterfejs\\UnosAktivnosti.aspx",
+              "RelativeToolTip": "UnosAktivnosti.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-07-18T12:17:25.325Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Pocetna.aspx.cs",
+              "DocumentMoniker": "D:\\Games\\SeminarskiMajkic\\Seminarski\\4_SlojPrezentacije\\KorisnickiInterfejs\\Pocetna.aspx.cs",
+              "RelativeDocumentMoniker": "Pocetna.aspx.cs",
+              "ToolTip": "D:\\Games\\SeminarskiMajkic\\Seminarski\\4_SlojPrezentacije\\KorisnickiInterfejs\\Pocetna.aspx.cs",
+              "RelativeToolTip": "Pocetna.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-18T11:41:43.751Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Pocetna.aspx",
+              "DocumentMoniker": "D:\\Games\\SeminarskiMajkic\\Seminarski\\4_SlojPrezentacije\\KorisnickiInterfejs\\Pocetna.aspx",
+              "RelativeDocumentMoniker": "Pocetna.aspx",
+              "ToolTip": "D:\\Games\\SeminarskiMajkic\\Seminarski\\4_SlojPrezentacije\\KorisnickiInterfejs\\Pocetna.aspx",
+              "RelativeToolTip": "Pocetna.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-07-18T11:41:31.234Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Admin.Master",
+              "DocumentMoniker": "D:\\Games\\SeminarskiMajkic\\Seminarski\\4_SlojPrezentacije\\KorisnickiInterfejs\\Admin.Master",
+              "RelativeDocumentMoniker": "Admin.Master",
+              "ToolTip": "D:\\Games\\SeminarskiMajkic\\Seminarski\\4_SlojPrezentacije\\KorisnickiInterfejs\\Admin.Master",
+              "RelativeToolTip": "Admin.Master",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-09-03T21:07:03.118Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Login.Master",
+              "DocumentMoniker": "D:\\Games\\SeminarskiMajkic\\Seminarski\\4_SlojPrezentacije\\KorisnickiInterfejs\\Login.Master",
+              "RelativeDocumentMoniker": "Login.Master",
+              "ToolTip": "D:\\Games\\SeminarskiMajkic\\Seminarski\\4_SlojPrezentacije\\KorisnickiInterfejs\\Login.Master",
+              "RelativeToolTip": "Login.Master",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-07-18T11:30:14.715Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Site.Master",
+              "DocumentMoniker": "D:\\Games\\SeminarskiMajkic\\Seminarski\\4_SlojPrezentacije\\KorisnickiInterfejs\\Site.Master",
+              "RelativeDocumentMoniker": "Site.Master",
+              "ToolTip": "D:\\Games\\SeminarskiMajkic\\Seminarski\\4_SlojPrezentacije\\KorisnickiInterfejs\\Site.Master",
+              "RelativeToolTip": "Site.Master",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-07-18T11:42:44.984Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "AdminPocetna.aspx.cs",
+              "DocumentMoniker": "D:\\Games\\SeminarskiMajkic\\Seminarski\\4_SlojPrezentacije\\KorisnickiInterfejs\\AdminPocetna.aspx.cs",
+              "RelativeDocumentMoniker": "AdminPocetna.aspx.cs",
+              "ToolTip": "D:\\Games\\SeminarskiMajkic\\Seminarski\\4_SlojPrezentacije\\KorisnickiInterfejs\\AdminPocetna.aspx.cs",
+              "RelativeToolTip": "AdminPocetna.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T21:21:21.754Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "AdminPocetna.aspx",
+              "DocumentMoniker": "D:\\Games\\SeminarskiMajkic\\Seminarski\\4_SlojPrezentacije\\KorisnickiInterfejs\\AdminPocetna.aspx",
+              "RelativeDocumentMoniker": "AdminPocetna.aspx",
+              "ToolTip": "D:\\Games\\SeminarskiMajkic\\Seminarski\\4_SlojPrezentacije\\KorisnickiInterfejs\\AdminPocetna.aspx",
+              "RelativeToolTip": "AdminPocetna.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-09-03T21:21:06.258Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Admin.Master.designer.cs",
+              "DocumentMoniker": "D:\\Games\\SeminarskiMajkic\\Seminarski\\4_SlojPrezentacije\\KorisnickiInterfejs\\Admin.Master.designer.cs",
+              "RelativeDocumentMoniker": "Admin.Master.designer.cs",
+              "ToolTip": "D:\\Games\\SeminarskiMajkic\\Seminarski\\4_SlojPrezentacije\\KorisnickiInterfejs\\Admin.Master.designer.cs",
+              "RelativeToolTip": "Admin.Master.designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAwD4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T21:22:57.679Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Web.config",
+              "DocumentMoniker": "D:\\Games\\SeminarskiMajkic\\Seminarski\\4_SlojPrezentacije\\KorisnickiInterfejs\\Web.config",
+              "RelativeDocumentMoniker": "Web.config",
+              "ToolTip": "D:\\Games\\SeminarskiMajkic\\Seminarski\\4_SlojPrezentacije\\KorisnickiInterfejs\\Web.config",
+              "RelativeToolTip": "Web.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-07-18T11:45:02.35Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Admin.Master.cs",
+              "DocumentMoniker": "D:\\Games\\SeminarskiMajkic\\Seminarski\\4_SlojPrezentacije\\KorisnickiInterfejs\\Admin.Master.cs",
+              "RelativeDocumentMoniker": "Admin.Master.cs",
+              "ToolTip": "D:\\Games\\SeminarskiMajkic\\Seminarski\\4_SlojPrezentacije\\KorisnickiInterfejs\\Admin.Master.cs",
+              "RelativeToolTip": "Admin.Master.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T21:22:56.472Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "Login.aspx.designer.cs",
+              "DocumentMoniker": "D:\\Games\\SeminarskiMajkic\\Seminarski\\4_SlojPrezentacije\\KorisnickiInterfejs\\Login.aspx.designer.cs",
+              "RelativeDocumentMoniker": "Login.aspx.designer.cs",
+              "ToolTip": "D:\\Games\\SeminarskiMajkic\\Seminarski\\4_SlojPrezentacije\\KorisnickiInterfejs\\Login.aspx.designer.cs",
+              "RelativeToolTip": "Login.aspx.designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-18T11:43:50.64Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "PrijavaPodsticajDetaljiIzmena.aspx.designer.cs",
+              "DocumentMoniker": "D:\\Games\\SeminarskiMajkic\\Seminarski\\4_SlojPrezentacije\\KorisnickiInterfejs\\PrijavaPodsticajDetaljiIzmena.aspx.designer.cs",
+              "RelativeDocumentMoniker": "PrijavaPodsticajDetaljiIzmena.aspx.designer.cs",
+              "ToolTip": "D:\\Games\\SeminarskiMajkic\\Seminarski\\4_SlojPrezentacije\\KorisnickiInterfejs\\PrijavaPodsticajDetaljiIzmena.aspx.designer.cs",
+              "RelativeToolTip": "PrijavaPodsticajDetaljiIzmena.aspx.designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-02T11:57:38.807Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "AktivnostDetaljiIzmena.aspx.designer.cs",
+              "DocumentMoniker": "D:\\Games\\SeminarskiMajkic\\Seminarski\\4_SlojPrezentacije\\KorisnickiInterfejs\\AktivnostDetaljiIzmena.aspx.designer.cs",
+              "RelativeDocumentMoniker": "AktivnostDetaljiIzmena.aspx.designer.cs",
+              "ToolTip": "D:\\Games\\SeminarskiMajkic\\Seminarski\\4_SlojPrezentacije\\KorisnickiInterfejs\\AktivnostDetaljiIzmena.aspx.designer.cs",
+              "RelativeToolTip": "AktivnostDetaljiIzmena.aspx.designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-19T19:39:46.874Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "SPPrijavaPodsticajDBKlasa.cs",
+              "DocumentMoniker": "D:\\Seminarski\\1_SlojPodataka\\KlasePodataka\\SPKlase\\SPPrijavaPodsticajDBKlasa.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\Seminarski\\1_SlojPodataka\\KlasePodataka\\SPKlase\\SPPrijavaPodsticajDBKlasa.cs",
+              "ToolTip": "D:\\Seminarski\\1_SlojPodataka\\KlasePodataka\\SPKlase\\SPPrijavaPodsticajDBKlasa.cs",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\Seminarski\\1_SlojPodataka\\KlasePodataka\\SPKlase\\SPPrijavaPodsticajDBKlasa.cs",
+              "ViewState": "AgIAAKIAAAAAAAAAAAAwwLQAAABYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-19T11:18:02.286Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "SPParcelaDBKlasa.cs",
+              "DocumentMoniker": "D:\\Seminarski\\1_SlojPodataka\\KlasePodataka\\SPKlase\\SPParcelaDBKlasa.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\Seminarski\\1_SlojPodataka\\KlasePodataka\\SPKlase\\SPParcelaDBKlasa.cs",
+              "ToolTip": "D:\\Seminarski\\1_SlojPodataka\\KlasePodataka\\SPKlase\\SPParcelaDBKlasa.cs",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\Seminarski\\1_SlojPodataka\\KlasePodataka\\SPKlase\\SPParcelaDBKlasa.cs",
+              "ViewState": "AgIAADwAAAAAAAAAAAAQwE8AAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-19T14:50:21.589Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "SPAktivnostDBKlasa.cs",
+              "DocumentMoniker": "D:\\Seminarski\\1_SlojPodataka\\KlasePodataka\\SPKlase\\SPAktivnostDBKlasa.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\Seminarski\\1_SlojPodataka\\KlasePodataka\\SPKlase\\SPAktivnostDBKlasa.cs",
+              "ToolTip": "D:\\Seminarski\\1_SlojPodataka\\KlasePodataka\\SPKlase\\SPAktivnostDBKlasa.cs",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\Seminarski\\1_SlojPodataka\\KlasePodataka\\SPKlase\\SPAktivnostDBKlasa.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAF0AAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-18T12:37:05.762Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "FormaAktivnostUnosKlasa.cs",
+              "DocumentMoniker": "D:\\Seminarski\\4_SlojPrezentacije\\PrezentacionaLogika\\FormaAktivnostUnosKlasa.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\Seminarski\\4_SlojPrezentacije\\PrezentacionaLogika\\FormaAktivnostUnosKlasa.cs",
+              "ToolTip": "D:\\Seminarski\\4_SlojPrezentacije\\PrezentacionaLogika\\FormaAktivnostUnosKlasa.cs",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\Seminarski\\4_SlojPrezentacije\\PrezentacionaLogika\\FormaAktivnostUnosKlasa.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAtwB0AAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-18T12:34:49.916Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "Odjava.aspx",
+              "DocumentMoniker": "D:\\Games\\SeminarskiMajkic\\Seminarski\\4_SlojPrezentacije\\KorisnickiInterfejs\\Odjava.aspx",
+              "RelativeDocumentMoniker": "Odjava.aspx",
+              "ToolTip": "D:\\Games\\SeminarskiMajkic\\Seminarski\\4_SlojPrezentacije\\KorisnickiInterfejs\\Odjava.aspx",
+              "RelativeToolTip": "Odjava.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-07-18T12:07:40.061Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "Odjava.aspx.cs",
+              "DocumentMoniker": "D:\\Games\\SeminarskiMajkic\\Seminarski\\4_SlojPrezentacije\\KorisnickiInterfejs\\Odjava.aspx.cs",
+              "RelativeDocumentMoniker": "Odjava.aspx.cs",
+              "ToolTip": "D:\\Games\\SeminarskiMajkic\\Seminarski\\4_SlojPrezentacije\\KorisnickiInterfejs\\Odjava.aspx.cs",
+              "RelativeToolTip": "Odjava.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-18T12:07:52.111Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "Login.Master.designer.cs",
+              "DocumentMoniker": "D:\\Games\\SeminarskiMajkic\\Seminarski\\4_SlojPrezentacije\\KorisnickiInterfejs\\Login.Master.designer.cs",
+              "RelativeDocumentMoniker": "Login.Master.designer.cs",
+              "ToolTip": "D:\\Games\\SeminarskiMajkic\\Seminarski\\4_SlojPrezentacije\\KorisnickiInterfejs\\Login.Master.designer.cs",
+              "RelativeToolTip": "Login.Master.designer.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAACEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-18T11:42:06.666Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "Pocetna.aspx.designer.cs",
+              "DocumentMoniker": "D:\\Games\\SeminarskiMajkic\\Seminarski\\4_SlojPrezentacije\\KorisnickiInterfejs\\Pocetna.aspx.designer.cs",
+              "RelativeDocumentMoniker": "Pocetna.aspx.designer.cs",
+              "ToolTip": "D:\\Games\\SeminarskiMajkic\\Seminarski\\4_SlojPrezentacije\\KorisnickiInterfejs\\Pocetna.aspx.designer.cs",
+              "RelativeToolTip": "Pocetna.aspx.designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-18T11:41:54.553Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "Login.Master.cs",
+              "DocumentMoniker": "D:\\Games\\SeminarskiMajkic\\Seminarski\\4_SlojPrezentacije\\KorisnickiInterfejs\\Login.Master.cs",
+              "RelativeDocumentMoniker": "Login.Master.cs",
+              "ToolTip": "D:\\Games\\SeminarskiMajkic\\Seminarski\\4_SlojPrezentacije\\KorisnickiInterfejs\\Login.Master.cs",
+              "RelativeToolTip": "Login.Master.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-18T11:40:03.695Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

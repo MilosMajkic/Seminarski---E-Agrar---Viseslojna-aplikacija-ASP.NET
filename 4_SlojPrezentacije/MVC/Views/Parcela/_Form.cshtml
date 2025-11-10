@@ -1,0 +1,42 @@
+﻿@model KlasePodataka.Entiteti.ParcelaKlasa
+
+@Html.ValidationSummary(true, "", new { @class = "text-danger" })
+
+<div class="mb-3">
+     @Html.LabelFor(m => m.Naziv, new { @class = "form-label" })
+     @Html.TextBoxFor(m => m.Naziv, new { @class = "form-control", maxlength = 100, autocomplete = "off" })
+     @Html.ValidationMessageFor(m => m.Naziv, "", new { @class = "text-danger" })
+</div>
+
+<div class="mb-3">
+     @Html.LabelFor(m => m.Povrsina, new { @class = "form-label" })
+     @Html.TextBoxFor(
+         m => m.Povrsina,
+         "{0:0.##}",                         // server-side format
+         new
+             {
+             @class = "form-control",
+             inputmode = "decimal",          // prikaz numeričke tastature na mobu
+             autocomplete = "off"
+             // po želji: pattern = "\\d+(,\\d{1,2})?"   // 10, 10,5, 10,50
+         }
+     )
+     @Html.ValidationMessageFor(m => m.Povrsina, "", new { @class = "text-danger" })
+</div>
+
+<div class="mb-3">
+     @Html.LabelFor(m => m.Lokacija, new { @class = "form-label" })
+     @Html.TextBoxFor(m => m.Lokacija, new { @class = "form-control", maxlength = 100, autocomplete = "off" })
+     @Html.ValidationMessageFor(m => m.Lokacija, "", new { @class = "text-danger" })
+</div>
+
+<div class="mb-3">
+     @Html.Label("Korisnik", new { @class = "form-label" })
+     @Html.DropDownListFor(
+         m => m.KorisnikId,
+         (SelectList)ViewBag.Korisnici,
+         "-- Izaberi korisnika --",
+         new { @class = "form-select" }
+     )
+     @Html.ValidationMessageFor(m => m.KorisnikId, "", new { @class = "text-danger" })
+</div>

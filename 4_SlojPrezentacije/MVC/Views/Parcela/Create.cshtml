@@ -1,0 +1,25 @@
+﻿@model KlasePodataka.Entiteti.ParcelaKlasa
+@{
+     ViewBag.Title = "Nova parcela";
+}
+<h2>Nova parcela</h2>
+
+@using (Html.BeginForm())
+{
+     @Html.AntiForgeryToken()
+     @Html.Partial("_Form", Model)
+
+     <button type="submit" class="btn btn-primary">Sačuvaj</button>
+     @Html.ActionLink("Nazad", "Index", null, new { @class = "btn btn-secondary ms-2" })
+}
+
+@section Scripts {
+     @Scripts.Render("~/bundles/jqueryval")
+
+     <script>
+        
+        $.validator.methods.number = function (value, element) {
+            return this.optional(element) || /^-?\d+(,\d+)?$/.test(value);
+        };
+     </script>
+}
